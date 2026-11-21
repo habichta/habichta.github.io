@@ -6,14 +6,6 @@
 </li>
 {% endif %}
 
-{% if site.theme_settings.email_address %}
-<li>
-	<a href="mailto:{{ site.theme_settings.email_address }}" title="{{ site.theme_settings.str_email }}">
-		{% include icon.html name="envelope" %}
-	</a>
-</li>
-{% endif %}
-
 {% if site.theme_settings.behance %}
 <li>
 	<a href="https://www.behance.net/{{ site.theme_settings.behance }}" title="{{ site.theme_settings.str_follow_on }} Behance">
@@ -50,6 +42,14 @@
 <li>
 	<a href="https://www.flickr.com/photos/{{ site.theme_settings.flickr }}" title="{{ site.theme_settings.str_follow_on }} Flickr">
 		<i class="fab fa-fw fa-flickr"></i>
+	</a>
+</li>
+{% endif %}
+
+{% if site.theme_settings.codeberg %}
+<li>
+	<a href="https://codeberg.org/{{ site.theme_settings.codeberg }}" title="{{ site.theme_settings.str_follow_on }} Codeberg">
+		{% include icon.html name="codeberg" %}
 	</a>
 </li>
 {% endif %}
@@ -178,6 +178,14 @@
 <li>
 	<a href="https://gitter.im/{{ site.theme_settings.gitter }}" title="{{ site.theme_settings.str_follow_on }} Gitter">
 		<i class="fab fa-fw fa-gitter"></i>
+	</a>
+</li>
+{% endif %}
+
+{% if site.theme_settings.email_address %}
+<li>
+	<a href="mailto:{{ site.theme_settings.email_address }}" title="{{ site.theme_settings.str_email }}">
+		{% include icon.html name="envelope" %}
 	</a>
 </li>
 {% endif %}
