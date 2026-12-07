@@ -37,7 +37,7 @@ layout: null
 
 ## Education
 
-- B.Sc and M.Sc in Computer Science, ETH Zurich (focus: distributed systems and machine learning). Master thesis in the Learning & Adaptive Systems group of Prof. Andreas Krause, chair of the [ETH AI Center](https://ai.ethz.ch/), on deep reinforcement learning for the control of PV power plants.
+- B.Sc and M.Sc in Computer Science, ETH Zurich (focus: distributed systems and machine learning). Master thesis in the Learning & Adaptive Systems group of Prof. Andreas Krause, chair of the [ETH AI Center](https://ai.ethz.ch/), on deep reinforcement learning for the control of PV power plants to improve grid stability, in collaboration with [ABB](https://www.abb.com/global/en/company/stories/wind-solar-energy).
 - B.A. HSG in Economics, University of St. Gallen, with an exchange year at the University of Hong Kong.
 
 ## Values
