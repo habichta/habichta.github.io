@@ -1,5 +1,8 @@
 .site-header {
   @extend %padding-small;
+  // A percentage here scales with page width, which made the header tall on wide screens
+  padding-top: 1em;
+  padding-bottom: 1em;
   background: $brand-color;
   border-bottom: 1px solid $border-color;
   display: flex;
