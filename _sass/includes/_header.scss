@@ -75,6 +75,43 @@
     }
   }
 
+  .hiring-pill {
+    display: inline-flex;
+    margin: 0 auto;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.35em 1.1em;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #1d6cc0, #c23a72);
+    color: #fff;
+    font-weight: bold;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(229, 80, 138, 0.35);
+    &:hover {
+      color: #fff;
+      text-decoration: none;
+      background: linear-gradient(90deg, #17599e, #a32f60);
+    }
+  }
+  .hiring-dot {
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 50%;
+    background: #fff;
+    animation: hiring-pulse 2s ease-in-out infinite;
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+  @media (max-width: 1000px) {
+    .branding {
+      width: 100%;
+    }
+    .hiring-pill {
+      margin-top: 0.75em;
+    }
+  }
+
   .site-nav {
     ul {
       margin: 0;
@@ -89,10 +126,10 @@
     li {
       display: flex;
     }
-    @media (max-width: 1100px) {
+    @media (max-width: 1350px) {
       width: 100%;
       ul {
-        padding-top: $padding-small;
+        padding-top: 0.75em;
         justify-content: flex-start;
         width: 100%;
       }
@@ -134,4 +171,9 @@
            color: $search-color;
         }
     }
+}
+
+@keyframes hiring-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.6); }
 }

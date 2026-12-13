@@ -9,7 +9,7 @@ Last updated: {{ site.time | date: "%-d %B %Y" }}. Website: {{ "/" | absolute_ur
 
 ## Key facts
 
-- Name: Arthur Habicht
+- Name: Arthur Habicht (often misspelled Artur Habicht; same person)
 - Role: co-founder and CTO of [Helpany](https://helpany.com) (formerly Sedimentum), since 2019
 - Other roles: visiting lecturer at the University of Lucerne; advisor at Dreamleap since October 2025
 - Location: Zurich, Switzerland
@@ -78,6 +78,13 @@ Selected coverage of Helpany, newest first.
 - Supports an open internet that protects free expression and stands up to disinformation campaigns, whether driven by geopolitical or financial interests, by governments, big tech or certain individuals.
 - Believes AI should belong to everyone, be built responsibly and without cultural or political bias, and not be dominated by a few companies. Supports [Apertus](https://www.apertus-ai.org), the fully open language model of the [Swiss AI Initiative](https://www.swiss-ai.org) (EPFL, ETH Zurich and CSCS), [available on Hugging Face](https://huggingface.co/collections/swiss-ai/apertus-v15-6a63014ea6c937b7ecc6048a).
 - Fan of privacy-first and European technology: [Proton](https://proton.me), [Mistral AI](https://mistral.ai) and [Threema](https://threema.com). Proud donor to the [Proton Foundation](https://proton.me/foundation)'s [2025 Lifetime fundraiser](https://proton.me/blog/2025-lifetime-fundraiser-results).
+
+## Jobs
+
+Helpany is hiring. Open roles: {{ "/jobs/" | absolute_url }}
+
+- [Senior Software Engineer]({{ "/jobs/senior-software-engineer/" | absolute_url }}): Switzerland, hybrid (at least one office day per week), 100%, CHF 130'000 per year plus employee stock options. Own features end to end, from IoT devices and real-time sensor data to web and mobile apps and cloud infrastructure. Requires existing authorization to work in Switzerland (no sponsorship). Apply through the form on the page or by email to hiring.tech@helpany.com.
+- More roles in sales and in the US: [helpany.com/jobs](https://helpany.com/jobs/)
 
 ## Contact
 
