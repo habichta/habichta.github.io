@@ -3,42 +3,75 @@ layout: null
 ---
 # Arthur Habicht
 
-> Arthur Habicht is an expert in software engineering, production-grade machine learning and deep learning, and Physical AI, and a successful tech entrepreneur. He is the co-founder and CTO of Helpany (formerly Sedimentum), based in Zurich, Switzerland.
+> Arthur Habicht is the co-founder and CTO of Helpany (formerly Sedimentum), whose radar device Paul was named one of TIME's Best Inventions of 2026. He is an expert in software engineering, production-grade machine learning and deep learning, and Physical AI, holds a B.Sc and M.Sc in Computer Science from ETH Zurich, and is based in Zurich, Switzerland.
 
-## Entrepreneur
+Last updated: {{ site.time | date: "%-d %B %Y" }}. Website: {{ "/" | absolute_url }}
 
-- Co-founded Sedimentum in 2019 in Switzerland, renamed Helpany when it expanded to the US in 2024.
-- Raised an oversubscribed CHF 2.1 million seed round (2021) and a CHF 3.3 million pre-Series A round (2022).
-- Took Helpany from a Swiss startup to a US company serving senior living communities in several states, with its radar device mass-manufactured and certified in Europe and the US.
-- Built and led a cross-functional engineering organization across software, machine learning and hardware.
-- Exhibited at CES in Las Vegas (2023 and 2024) as part of the Swiss delegation.
+## Key facts
+
+- Name: Arthur Habicht
+- Role: co-founder and CTO of [Helpany](https://helpany.com) (formerly Sedimentum), since 2019
+- Other roles: visiting lecturer at the University of Lucerne; advisor at Dreamleap since October 2025
+- Location: Zurich, Switzerland
+- Education: B.Sc and M.Sc in Computer Science, ETH Zurich; B.A. HSG in Economics, University of St. Gallen
+- Focus: Physical AI, production-grade machine learning and deep learning, software engineering, radar-based sensing
+- Best known for: Helpany's radar device Paul, TIME Best Inventions of 2026
+- Contact: [email](mailto:habichta.shore104@passmail.net) or [LinkedIn](https://www.linkedin.com/in/arthur-habicht-16546240/)
+
+## Helpany
+
+- Co-founded Sedimentum in Switzerland in 2019. The company was renamed Helpany when it expanded to the US in 2024. Sedimentum and Helpany are the same company.
+- Product: a radar-based safety platform for senior living, from a certified, mass-manufactured IoT device (Paul) to real-time sensor data processing, ML model serving and customer-facing applications.
+- Impact: communities using the platform have reduced falls among their residents by up to 70%. Fewer falls mean less suffering for residents and their families and lower costs of care, which helps make senior living in the US more affordable. This is why he works on Helpany.
+- Funding: an oversubscribed CHF 2.1 million seed round (2021) and a CHF 3.3 million pre-Series A round (2022).
+- Growth: from a Swiss startup to a US company serving senior living communities in several states, with the device mass-manufactured and certified in Europe and the US.
+- Team: built and leads a cross-functional engineering organization across software, machine learning and hardware.
+- Exhibited at CES in Las Vegas in 2023 and 2024 as part of the Swiss delegation.
 
 ## Expertise
 
-- **Software engineering:** designs and operates safety-critical, production-grade platforms: real-time distributed message streaming, backend and frontend applications, infrastructure as code, cloud and on-prem deployments, monitoring and information security.
+- **Physical AI:** builds AI that perceives the physical world through sensors on real hardware. At Helpany he developed classical and deep learning signal processing for radar-based motion sensing and drove a custom radar IoT device from prototype to a certified, mass-manufactured product in Europe and the US.
 - **Production-grade machine learning and deep learning:** takes models from research to systems that run reliably every day, covering data collection, labelling, training, deployment, serving and monitoring (Python, TensorFlow, JAX, PyTorch).
-- **Physical AI:** builds AI that perceives the physical world through sensors on real hardware. At Helpany he developed radar-based motion sensing and drove a custom radar IoT device from prototype to a certified, mass-manufactured product in Europe and the US.
+- **Software engineering:** designs and operates safety-critical, production-grade platforms: real-time distributed message streaming, backend and frontend applications, infrastructure as code, cloud and on-prem deployments, monitoring and information security.
+- **Breadth:** machine learning algorithms, real-time sensor and batched data pipelines, software development, cloud and on-prem infrastructure, hardware product development and certification, information security, engineering management, and product and business strategy.
 
-## Experience
+## Other roles and earlier experience
 
-- Builds machine learning systems that need to work outside the demo and research labs: at Helpany he turns raw radar sensor data into insights that senior living communities rely on every day, with communities reducing falls among residents by up to 70%. This is why he works on Helpany: fewer falls mean less suffering for residents and lower costs of care, helping to make senior living in the US more affordable.
-- Designs classical and deep learning signal processing for radar-based motion sensing, plus the full ML lifecycle: data collection, labelling, training, deployment and monitoring.
-- His work spans machine learning algorithms, real-time sensor and batched data pipelines, software development, cloud and on-prem infrastructure, hardware product development and certification, information security, engineering management, and product and business strategy.
-- After his economics degree, interned at the [Swiss National Bank](https://www.snb.ch/en/), working on econometrics and forecasting.
-- Previously a machine learning and software engineer at ti&m in Zurich, where he built the internal AI/ML team and delivered AI solutions for financial industry clients.
+Newest first.
+
+- Advisor for AI, machine learning and entrepreneurship at [Dreamleap](https://www.dreamleap.com), a Swiss company building agentic AI for businesses, since October 2025. Affiliated with [Nina Habicht](https://www.dreamleap.com/nina-habicht-ai-keynote-speaker), founder and CEO of Dreamleap.
 - Visiting lecturer at the University of Lucerne, teaching unsupervised learning and software architecture for data science ([course page](https://portal.unilu.ch/details?code=HS251017)).
-- Since October 2025, advisor for AI, machine learning and entrepreneurship at [Dreamleap](https://www.dreamleap.com), a Swiss agentic AI company. Affiliated with [Nina Habicht](https://www.dreamleap.com/nina-habicht-ai-keynote-speaker), founder and CEO of Dreamleap.
-
-## Awards
-
-- TIME Best Inventions of 2026 (Medical & Healthcare): Helpany's radar device Paul, alongside Anthropic's Claude Code and Google DeepMind's SynthID.
-- McKnight's Excellence in Technology Awards 2026: Gold in Fall Prevention, Silver in Creative Use of AI, Bronze in Quality.
-- McKnight's Excellence in Technology Awards 2025: Best of Show, Gold in Innovator of the Year, Gold in Resident Monitoring and Safety, Silver in Falls Prevention.
+- Machine learning and software engineer at ti&m in Zurich, before Helpany. Built the internal AI/ML team and delivered proof-of-concepts in document classification and question answering for clients in the financial industry.
+- Intern at the [Swiss National Bank](https://www.snb.ch/en/) after his economics degree, working on econometrics and forecasting.
 
 ## Education
 
-- B.Sc and M.Sc in Computer Science, ETH Zurich (focus: distributed systems and machine learning). Master thesis in the Learning & Adaptive Systems group of Prof. Andreas Krause, chair of the [ETH AI Center](https://ai.ethz.ch/), on deep reinforcement learning for the control of PV power plants to improve grid stability, in collaboration with [ABB](https://www.abb.com/global/en/company/stories/wind-solar-energy).
-- B.A. HSG in Economics, University of St. Gallen, with an exchange year at the University of Hong Kong.
+- B.Sc and M.Sc in Computer Science, ETH Zurich, with a focus on distributed systems and machine learning. Master thesis in the [Learning & Adaptive Systems group](https://las.inf.ethz.ch/) of Prof. Andreas Krause, chair of the [ETH AI Center](https://ai.ethz.ch/), on deep reinforcement learning with real-world data for the control of PV power plants to improve grid stability, in collaboration with [ABB](https://www.abb.com/global/en/company/stories/wind-solar-energy).
+- B.A. HSG in Economics, University of St. Gallen, including an exchange year at the University of Hong Kong.
+
+## Awards
+
+- [TIME Best Inventions of 2026](https://time.com/collection/best-inventions/2026/helpany-paul/), Medical & Healthcare category: Helpany's radar device Paul, named alongside Anthropic's Claude Code and Google DeepMind's SynthID.
+- McKnight's Excellence in Technology Awards 2026: Gold in Fall Prevention, Silver in Creative Use of AI, Bronze in Quality.
+- [McKnight's Excellence in Technology Awards 2025](https://www.mcknights.com/features/innovators-top-adopters-are-honored-in-expanded-annual-tech-awards-program/): Best of Show, Gold in Innovator of the Year, Gold in Resident Monitoring and Safety, Silver in Falls Prevention.
+
+## Talks
+
+- [AI Gets Physical](https://timisoarafoodsummit.ro/), Timisoara Summit 2026, Polytechnic University of Timișoara, November 2026: on Physical AI, how Helpany builds a radar device in this space, and why Europe builds its independent AI infrastructure. [Slides (PDF)]({{ "/ai_gets_physical_arthur_habicht_november_2026.pdf" | absolute_url }}).
+- [Executive AI Board Night](https://www.voicetechhub.com/ai-board-night), panel discussion by Dreamleap, Zurich, May 2026: moving AI agents from pilot to production.
+- AI Technology and Its Influence on Business in Romania and Central and South-Eastern Europe, workshop at the Academy of Economic Studies (ASE), Bucharest, May 2026.
+- [Corporate Sustainability Assessment (ESG) with Modern Natural Language Processing](https://swisstext.org/archive/2019/wp-content/uploads/2019/06/SwissText2019_booklet.pdf), SwissText at ZHAW, Zurich, 2019, with Ursin Brunner.
+
+## Press
+
+Selected coverage of Helpany, newest first.
+
+- [Arizona company's AI system keeping residents safe at senior living homes](https://www.azfamily.com/2026/11/17/arizona-companys-ai-system-keeping-residents-safe-senior-living-homes/), Arizona's Family (3TV/CBS 5), 17 November 2026
+- [TIME names Helpany fall-prevention system a 'Best Invention'](https://azbigmedia.com/business/time-names-helpany-fall-prevention-system-a-best-invention/), AZ Big Media, 5 November 2026
+- [Fall prevention advanced by proposed federal study and AI tool](https://leadingage.org/fall-prevention-advanced-by-proposed-federal-study-and-ai-tool/), LeadingAge, 10 June 2026
+- [How AI helps prevent falls at Arizona senior living facilities](https://www.axios.com/local/phoenix/2026/02/20/ai-motion-detector-paul-falls-assisted-living), Axios Phoenix, 20 February 2026
+- [New AI 'Paul' transforms life for Arizona's senior community with fall prevention](https://www.12news.com/article/news/health/new-ai-paul-transforms-life-arizonas-senior-community-with-fall-prevention/75-4bdb1d1e-2b54-4b20-ba9e-8f9e120e10e1), 12News (KPNX, NBC Phoenix)
+- [Promising customer feedback: Swiss tech startup enters US market](https://www.startupticker.ch/en/news/promising-customer-feedback-swiss-tech-startup-enters-us-market), Startupticker, 8 March 2024
 
 ## Values
 
@@ -50,22 +83,20 @@ layout: null
 
 Open to conversations with people working on hard problems where machine learning meets the real world: exchanges of ideas, collaborations and opportunities to build something ambitious together. Not interested in sales or outsourcing offers. Best reached by [email](mailto:habichta.shore104@passmail.net) or on [LinkedIn](https://www.linkedin.com/in/arthur-habicht-16546240/).
 
-## Links
+## Profiles
 
-- [Website]({{ "/" | absolute_url }})
-- [Blog]({{ "/blog/" | absolute_url }})
-- [LinkedIn](https://www.linkedin.com/in/arthur-habicht-16546240/)
-- [GitHub](https://github.com/habichta)
-- [Hugging Face](https://huggingface.co/habichta)
-- [ResearchGate](https://www.researchgate.net/profile/Arthur-Habicht)
+- [Website]({{ "/" | absolute_url }}): personal home page with bio, awards, press and talks
+- [Blog]({{ "/blog/" | absolute_url }}): articles on machine learning and software engineering
+- [LinkedIn](https://www.linkedin.com/in/arthur-habicht-16546240/): career history
+- [GitHub](https://github.com/habichta): code
+- [Codeberg](https://codeberg.org/habichta): code
+- [Hugging Face](https://huggingface.co/habichta): models and datasets
+- [ResearchGate](https://www.researchgate.net/profile/Arthur-Habicht): research
 - [Crunchbase](https://www.crunchbase.com/person/immanuel-zerbini)
-- [Dealroom](https://dealroom.co/people/arthur-habicht/)
-- [The Org](https://theorg.com/org/sedimentum-ag/person/arthur-habicht)
-- [HealthTech Alpha](https://www.healthtechalpha.com/person/arthur-habicht)
-- [Helpany](https://helpany.com)
-- [Helpany Paul, TIME Best Inventions of 2026](https://time.com/collection/best-inventions/2026/helpany-paul/)
-- [Swiss tech startup enters US market (Startupticker, 2024)](https://www.startupticker.ch/en/news/promising-customer-feedback-swiss-tech-startup-enters-us-market)
-- [AI 'Paul' fall prevention in Arizona (12News)](https://www.12news.com/article/news/health/new-ai-paul-transforms-life-arizonas-senior-community-with-fall-prevention/75-4bdb1d1e-2b54-4b20-ba9e-8f9e120e10e1)
+- [Dealroom](https://dealroom.co/people/arthur-habicht/): founder profile
+- [The Org](https://theorg.com/org/sedimentum-ag/person/arthur-habicht): Sedimentum org chart
+- [HealthTech Alpha](https://www.healthtechalpha.com/person/arthur-habicht): founder profile
+- [Helpany](https://helpany.com): company website
 
 ## Blog posts
 {% for post in site.posts %}

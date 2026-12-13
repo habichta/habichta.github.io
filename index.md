@@ -2,7 +2,7 @@
 layout: page
 ---
 
-Hi, I'm Arthur Habicht, [ETH Zurich](https://ethz.ch/en.html) alumnus with a focus on Artificial Intelligence, co-founder and CTO of [Helpany](https://helpany.com), and an engineer working on [Physical AI](https://www.nvidia.com/en-us/glossary/generative-physical-ai/) and production-grade machine learning systems.
+Hi, I'm Arthur Habicht, co-founder and CTO of [Helpany](https://helpany.com), [ETH Zurich](https://ethz.ch/en.html) alumnus with a focus on Artificial Intelligence, and an engineer working on [Physical AI](https://www.nvidia.com/en-us/glossary/generative-physical-ai/) and production-grade machine learning systems.
 {: .intro-lead}
 
 I build machine learning systems that need to work outside the demo and research labs. At Helpany, that means turning raw sensor data into insights that senior living communities rely on every day. What I enjoy most is the moment a piece of technology stops being a prototype and becomes a product people trust.
