@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Senior Software Engineer at Helpany
-description: "Helpany is hiring a Senior Software Engineer in Switzerland (hybrid). Own features end to end, from IoT devices and real-time sensor data to web and mobile apps. CHF 130'000 plus equity."
+title: Senior Software Engineer (Full-Stack, IoT) at Helpany
+description: "Helpany is hiring a Senior Software Engineer (Full-Stack, IoT) in Switzerland, hybrid: devices, sensor data, web and mobile apps. CHF 130'000 plus equity."
 hide: true
 back_url: /jobs/
 ---
@@ -10,7 +10,7 @@ back_url: /jobs/
 <h3>Swiss engineering. Global ambition.</h3>
 <p>Helpany is an internationally recognized, proactive AI-powered wellbeing platform for senior living, developed by Sedimentum AG, a Swiss technology company headquartered in Cham, Zug. At Sedimentum, we develop intelligent, privacy-preserving technology that empowers seniors to live independently for as long as possible while enabling care teams to provide the right care at the right time. Our Swiss engineering team designs and develops hardware, including our radar technology, machine-learning models and sophisticated software applications, with privacy at the core of everything we build.</p>
 <p>Our technology already supports thousands of senior living residents across the United States, helping care teams reduce falls by up to 72%, reduce injury rates and improve the quality of life for seniors. Our product was recognized by TIME Magazine as one of the Best Inventions of 2026, and Helpany is already deployed across five U.S. states and continues to rapidly expand nationwide.</p>
-<p>To support our continued growth, Sedimentum AG is looking for a Senior Software Engineer to join our Swiss engineering team and actively shape the future of the Helpany platform.</p>
+<p>To support our continued growth, Sedimentum AG is looking for a Senior Software Engineer (Full-Stack, IoT) to join our Swiss engineering team and actively shape the future of the Helpany platform.</p>
 
 <h2>The role</h2>
 <p>Our sensors stream data around the clock. Your work turns these streams into the right alert for the right person, or the crucial insight that changes a resident’s care plan, improving their quality of life.</p>
@@ -37,6 +37,17 @@ back_url: /jobs/
   <li>Review code and actively improve our engineering practices and developer experience</li>
 </ul>
 
+<h2>What we offer</h2>
+<ul>
+  <li><strong>Competitive compensation and equity.</strong> An annual base salary of CHF 130’000, with the opportunity to qualify for our employee stock option program, allowing you to benefit from the company’s long-term growth</li>
+  <li><strong>Flexibility and autonomy.</strong> Hybrid working, flexible working hours, 25 days of paid vacation and access to coworking spaces around the world</li>
+  <li><strong>International exposure.</strong> Collaborate with colleagues across Switzerland and the U.S., with opportunities to travel to the U.S., engage directly with customers and participate in international team events</li>
+  <li><strong>Shape product and architecture decisions.</strong> Turn your ideas into reality with minimal bureaucracy and politics. We want to evolve our tech stack together with you</li>
+  <li><strong>Engineering without boundaries.</strong> Work across sophisticated technologies spanning proprietary hardware, IoT, AI and cloud infrastructure, with access to state-of-the-art engineering and AI tools</li>
+  <li><strong>Grow as we scale.</strong> Join a rapidly expanding international technology business where your contribution can have a lasting impact on the company’s future</li>
+  <li><strong>Technology with purpose.</strong> Build technology that makes a tangible difference in thousands of people’s lives and transforms an entire industry</li>
+</ul>
+
 <h2>What you bring</h2>
 <ul>
   <li>A degree in computer science or a related field from a university or university of applied sciences (FH)</li>
@@ -55,24 +66,13 @@ back_url: /jobs/
 </ul>
 <p class="job-inclusive">We welcome applicants of all backgrounds and are committed to an inclusive workplace.</p>
 
-<h2>What we offer</h2>
-<ul>
-  <li><strong>Competitive compensation and equity.</strong> An annual base salary of CHF 130’000, with the opportunity to qualify for our employee stock option program, allowing you to benefit from the company’s long-term growth</li>
-  <li><strong>Flexibility and autonomy.</strong> Hybrid working, flexible working hours, 25 days of paid vacation and access to coworking spaces around the world</li>
-  <li><strong>International exposure.</strong> Collaborate with colleagues across Switzerland and the U.S., with opportunities to travel to the U.S., engage directly with customers and participate in international team events</li>
-  <li><strong>Shape product and architecture decisions.</strong> Turn your ideas into reality with minimal bureaucracy and politics. We want to evolve our tech stack together with you</li>
-  <li><strong>Engineering without boundaries.</strong> Work across sophisticated technologies spanning proprietary hardware, IoT, AI and cloud infrastructure, with access to state-of-the-art engineering and AI tools</li>
-  <li><strong>Grow as we scale.</strong> Join a rapidly expanding international technology business where your contribution can have a lasting impact on the company’s future</li>
-  <li><strong>Technology with purpose.</strong> Build technology that makes a tangible difference in thousands of people’s lives and transforms an entire industry</li>
-</ul>
-
 <p class="job-friday">And yes, we deploy on Fridays.</p>
 {% endcapture %}
 <article class="job">
   <header class="job-hero">
     <img class="job-hero-heart" src="{{ "/assets/img/helpany-heart-large.webp" | relative_url }}" alt="" width="512" height="512">
     <p class="job-eyebrow">We are hiring</p>
-    <h1>Senior Software Engineer</h1>
+    <h1>Senior Software Engineer <span class="nowrap">(Full-Stack, IoT)</span></h1>
     <p class="job-tagline">Build the platform that elevates senior living communities to the next level.</p>
   </header>
 
@@ -150,7 +150,8 @@ back_url: /jobs/
             <p class="permit-warning" role="status" hidden>We do not offer work permit sponsorship, so we can only consider applicants who are already allowed to work in Switzerland. You can still send your application.</p>
             <p class="field-error" id="apply-authorization-error" hidden>Please choose an answer.</p>
           </fieldset>
-          <p class="apply-privacy">Sending opens your email app with your answers filled in, addressed to hiring.tech@helpany.com. Nothing is stored on this website.</p>
+          <p class="apply-cv"><strong>Please attach your CV</strong> to the email before you send it.</p>
+          <p class="apply-privacy">Sending opens your email app with your answers filled in. Nothing is stored on this website.</p>
           <button type="submit" id="apply-submit" class="apply-btn">Send application</button>
           <div class="after-send" role="status" hidden>
             <p><strong>Almost done:</strong> please attach your CV to the email before you send it.</p>
@@ -169,7 +170,7 @@ back_url: /jobs/
 {
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "title": "Senior Software Engineer",
+  "title": "Senior Software Engineer (Full-Stack, IoT)",
   "description": {{ overview | strip_newlines | jsonify }},
   "datePosted": "2026-12-13",
   "validThrough": "2027-06-13",
@@ -266,10 +267,17 @@ back_url: /jobs/
   }
 
   .job-hero h1 {
+    /* Leaves room for the heart on the right */
+    max-width: calc(100% - 3em);
     margin: 0.15em 0 0.25em;
     color: #14148c;
     font-size: 2.4em;
     line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .job-hero .nowrap {
+    white-space: nowrap;
   }
 
   .job-tagline {
@@ -510,6 +518,7 @@ back_url: /jobs/
 
   .vwp-note,
   .permit-warning,
+  .apply-cv,
   .after-send {
     margin: 0.6em 0 0;
     padding: 0.6em 0.8em;
@@ -525,6 +534,13 @@ back_url: /jobs/
   .permit-warning {
     background: #fff4e5;
     color: #8a4b00;
+  }
+
+  .apply-cv {
+    margin: 0 0 0.8em;
+    border-left: 4px solid #1d6cc0;
+    background: #eef5fd;
+    color: #14148c;
   }
 
   .after-send {
@@ -572,6 +588,7 @@ back_url: /jobs/
     }
 
     .job-hero h1 {
+      max-width: none;
       font-size: 1.9em;
     }
 

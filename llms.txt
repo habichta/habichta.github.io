@@ -83,7 +83,7 @@ Selected coverage of Helpany, newest first.
 
 Helpany is hiring. Open roles: {{ "/jobs/" | absolute_url }}
 
-- [Senior Software Engineer]({{ "/jobs/senior-software-engineer/" | absolute_url }}): Switzerland, hybrid (at least one office day per week), 100%, CHF 130'000 per year plus employee stock options. Own features end to end, from IoT devices and real-time sensor data to web and mobile apps and cloud infrastructure. Requires existing authorization to work in Switzerland (no sponsorship). Apply through the form on the page or by email to hiring.tech@helpany.com.
+- [Senior Software Engineer (Full-Stack, IoT)]({{ "/jobs/senior-software-engineer/" | absolute_url }}): Switzerland, hybrid (at least one office day per week), 100%, CHF 130'000 per year plus employee stock options. Own features end to end, from IoT devices and real-time sensor data to web and mobile apps and cloud infrastructure. Requires existing authorization to work in Switzerland (no sponsorship). Apply through the form on the page or by email to hiring.tech@helpany.com.
 - More roles in sales and in the US: [helpany.com/jobs](https://helpany.com/jobs/)
 
 ## Contact

@@ -19,7 +19,7 @@ I hold a B.Sc and M.Sc in Computer Science from [ETH Zurich](https://ethz.ch/en.
   <li>
     Radar-based safety platform for senior living, from a certified, mass-manufactured IoT device to real-time sensor data processing, ML model serving and customer-facing applications. Named one of <a href="https://time.com/collection/best-inventions/2026/helpany-paul/">TIME's Best Inventions of 2026</a> alongside Anthropic's <a href="https://claude.com/product/claude-code">Claude Code</a> and Google DeepMind's <a href="https://deepmind.google/models/synthid/">SynthID</a>.
     <span style="display: block; margin-top: 0.5em;"><strong>Why I work on it:</strong> communities using our platform have reduced falls among their residents by up to 70%. Fewer falls mean less suffering for residents and their families, and lower costs for the communities caring for them, which helps make senior living in the US more affordable.</span>
-    <span style="display: block; margin-top: 0.5em;"><strong>We're hiring</strong> a Senior Software Engineer in Switzerland. <a href="/jobs/">See open roles</a></span>
+    <span style="display: block; margin-top: 0.5em;"><strong>We're hiring</strong> a Senior Software Engineer (Full-Stack, IoT) in Switzerland. <a href="/jobs/">See open roles</a></span>
   </li>
 </ul>
 
