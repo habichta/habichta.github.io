@@ -138,7 +138,7 @@ I hold a B.Sc and M.Sc in Computer Science from [ETH Zurich](https://ethz.ch/en.
 
 <ul class="publication-list">
   <li>
-    <a href="/ai_gets_physical_arthur_habicht_november_2026.pdf" download="Arthur-Habicht-AI-Gets-Physical-Timisoara-Summit-2026.pdf"><strong>AI Gets Physical</strong>: download the slides (PDF)</a>
+    <a href="/assets/pdf/ai_gets_physical_arthur_habicht_november_2026.pdf" download="Arthur-Habicht-AI-Gets-Physical-Timisoara-Summit-2026.pdf"><strong>AI Gets Physical</strong>: download the slides (PDF)</a>
     <span class="presentation"><a href="https://timisoarafoodsummit.ro/">Timisoara Summit 2026</a>, “Robotics, AI and space technologies at Polytechnic University of Timișoara”, November 2026</span>
     <span style="display: block; margin-top: 0.5em;">On Physical AI: how we build a radar device in this space at Helpany, and why Europe builds its independent AI infrastructure.</span>
   </li>
