@@ -10,6 +10,7 @@
 	<style>{% capture main_scss %}@import "type-theme";{% endcapture %}{{ main_scss | scssify }}</style>
 	<link rel="preload" href="{{ "/assets/fonts/source-sans-pro-400.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="{{ "/assets/fonts/source-sans-pro-700.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+	{% if page.layout == "post" %}<link rel="preload" href="{{ "/assets/fonts/source-sans-pro-400-italic.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>{% endif %}
 
 	<!--Favicon-->
 	<link rel="shortcut icon" href="{{ site.baseurl }}/{{ site.theme_settings.favicon }}" type="image/x-icon">
