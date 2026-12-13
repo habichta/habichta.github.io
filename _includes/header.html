@@ -9,9 +9,11 @@
 			<img class="avatar" src="{{ "/assets/img/avatar-72.webp" | relative_url }}" alt="" width="72" height="72"/>
 		</a>
 		{% endif %}
-		<h1 class="site-title">
+		{% comment %}Pages with their own h1 get a plain title here, so each page has exactly one h1{% endcomment %}
+		{% if page.url == "/" or page.layout == "blog" %}{% assign title_tag = "h1" %}{% else %}{% assign title_tag = "p" %}{% endif %}
+		<{{ title_tag }} class="site-title">
 			<a href="{{ site.baseurl }}/">{{ site.theme_settings.title }}</a>
-		</h1>
+		</{{ title_tag }}>
 		<span class="title-logos">
 			<a href="https://helpany.com" aria-label="Helpany"><img class="logo-helpany" src="{{ "/assets/img/helpany-heart.webp" | relative_url }}" alt="Helpany" width="55" height="54"></a>
 			<a href="https://ethz.ch/en.html" aria-label="ETH Zurich"><img class="logo-eth" src="{{ "/assets/img/eth-logo.svg" | relative_url }}" alt="ETH Zurich" width="192" height="32"></a>
