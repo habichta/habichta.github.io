@@ -138,8 +138,8 @@ I hold a B.Sc and M.Sc in Computer Science from [ETH Zurich](https://ethz.ch/en.
 
 <ul class="publication-list">
   <li>
-    <a href="/ai_gets_physical_arthur_habicht_november_2026.pdf" download="Arthur-Habicht-AI-Gets-Physical-Timisoara-Summit-2026.pdf"><strong>AI Gets Physical</strong> - download the slides (PDF)</a>
-    <span class="presentation"><a href="https://timisoarafoodsummit.ro/">Timisoara Summit 2026</a> - “Robotics, AI and space technologies at Polytechnic University of Timișoara”, November 2026</span>
+    <a href="/ai_gets_physical_arthur_habicht_november_2026.pdf" download="Arthur-Habicht-AI-Gets-Physical-Timisoara-Summit-2026.pdf"><strong>AI Gets Physical</strong>: download the slides (PDF)</a>
+    <span class="presentation"><a href="https://timisoarafoodsummit.ro/">Timisoara Summit 2026</a>, “Robotics, AI and space technologies at Polytechnic University of Timișoara”, November 2026</span>
     <span style="display: block; margin-top: 0.5em;">On Physical AI: how we build a radar device in this space at Helpany, and why Europe builds its independent AI infrastructure.</span>
   </li>
   <li>
@@ -159,7 +159,7 @@ I hold a B.Sc and M.Sc in Computer Science from [ETH Zurich](https://ethz.ch/en.
   </li>
   <li>
     <a href="https://swisstext.org/archive/2019/wp-content/uploads/2019/06/SwissText2019_booklet.pdf"><strong>Corporate Sustainability Assessment (ESG) with Modern Natural Language Processing</strong></a>
-    <span class="presentation">SwissText at ZHAW, Zurich, Switzerland - with Ursin Brunner</span>
+    <span class="presentation">SwissText at ZHAW, Zurich, Switzerland (with Ursin Brunner)</span>
   </li>
 </ul>
 </details>
@@ -227,6 +227,12 @@ I'm always glad to hear from people working on hard problems where machine learn
     margin: 1.2em 0 0.5em;
   }
 
+  @media (max-width: 600px) {
+    .footer-logos {
+      gap: 0.8em 0.5em;
+    }
+  }
+
   .footer-logos img {
     height: 20px;
     width: auto;
@@ -285,6 +291,7 @@ I'm always glad to hear from people working on hard problems where machine learn
 
   article h2 {
     font-size: 1.5em;
+    margin-top: 1.5em;
   }
 
   h2 a.anchor {
@@ -305,7 +312,7 @@ I'm always glad to hear from people working on hard problems where machine learn
   details.more-news summary {
     cursor: pointer;
     color: #2475b5;
-    margin: 0.5em 0 1em;
+    margin: 0.5em 0 0;
   }
 
   /* once expanded, the only toggle is the button below the list */
@@ -315,7 +322,7 @@ I'm always glad to hear from people working on hard problems where machine learn
 
   details.more-news button.show-less {
     display: block;
-    margin: 0.5em 0 1em;
+    margin: 0.5em 0 0;
     padding: 0;
     border: 0;
     background: none;
