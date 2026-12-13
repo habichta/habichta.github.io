@@ -18,12 +18,9 @@
 			<a href="https://www.unisg.ch" aria-label="University of St. Gallen (HSG)"><img class="logo-hsg" src="{{ "/assets/img/hsg-logo.svg" | relative_url }}" alt="University of St. Gallen (HSG)" width="90" height="100"></a>
 		</span>
 	</div>
+	<a class="hiring-pill" href="{{ "/jobs/" | relative_url }}"><span class="hiring-dot" aria-hidden="true"></span>We're hiring</a>
 	<nav class="site-nav">
 		<ul>
-			<!-- Home page button -->
-			<li>
-				<a class="page-link" href="{{ site.baseurl }}/">Home</a>
-			</li>
 			<!-- Other pages -->
 			{% if site.theme_settings.site_navigation_sort %}
 				{% assign site_pages = site.pages | sort: site.theme_settings.site_navigation_sort %}

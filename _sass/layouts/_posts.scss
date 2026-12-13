@@ -55,3 +55,33 @@ header {
     @extend %padding-regular;
   }
 }
+
+.back-nav {
+  @extend %padding-regular;
+  padding-top: 1.2em;
+  padding-bottom: 0;
+  float: left;
+  width: 100%;
+
+  + article,
+  + .home {
+    padding-top: 1em;
+  }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  color: $text-color;
+  font-size: 0.95em;
+
+  .icon {
+    width: 0.85em;
+    height: 0.85em;
+  }
+
+  &:hover {
+    color: $link-color;
+  }
+}
