@@ -57,7 +57,7 @@ Newest first.
 
 ## Talks
 
-- [AI Gets Physical](https://timisoarafoodsummit.ro/), Timisoara Summit 2026, Polytechnic University of Timișoara, November 2026: on Physical AI, how Helpany builds a radar device in this space, and why Europe builds its independent AI infrastructure. [Slides (PDF)]({{ "/ai_gets_physical_arthur_habicht_november_2026.pdf" | absolute_url }}).
+- [AI Gets Physical](https://timisoarafoodsummit.ro/), Timisoara Summit 2026, Polytechnic University of Timișoara, November 2026: on Physical AI, how Helpany builds a radar device in this space, and why Europe builds its independent AI infrastructure. [Slides (PDF)]({{ "/assets/pdf/ai_gets_physical_arthur_habicht_november_2026.pdf" | absolute_url }}).
 - [Executive AI Board Night](https://www.voicetechhub.com/ai-board-night), panel discussion by Dreamleap, Zurich, May 2026: moving AI agents from pilot to production.
 - AI Technology and Its Influence on Business in Romania and Central and South-Eastern Europe, workshop at the Academy of Economic Studies (ASE), Bucharest, May 2026.
 - [Corporate Sustainability Assessment (ESG) with Modern Natural Language Processing](https://swisstext.org/archive/2019/wp-content/uploads/2019/06/SwissText2019_booklet.pdf), SwissText at ZHAW, Zurich, 2019, with Ursin Brunner.
