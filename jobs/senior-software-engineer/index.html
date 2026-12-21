@@ -200,7 +200,13 @@ back_url: /jobs/
     var tabs = [document.getElementById('tab-overview'), document.getElementById('tab-application')];
     var panels = { 'tab-overview': 'panel-overview', 'tab-application': 'panel-application' };
 
-    function select(tab, focus) {
+    function trackEvent(name) {
+      try {
+        if (window.umami && typeof window.umami.track === 'function') window.umami.track(name);
+      } catch (e) { /* analytics must never break the page */ }
+    }
+
+    function select(tab, focus, track) {
       tabs.forEach(function (t) {
         var on = t === tab;
         t.setAttribute('aria-selected', on);
@@ -210,23 +216,28 @@ back_url: /jobs/
       if (focus) tab.focus();
       var hash = tab.id === 'tab-application' ? '#application' : location.pathname;
       if (history.replaceState) history.replaceState(null, '', hash);
+      if (track && tab.id === 'tab-application') trackEvent('apply-open');
     }
 
     tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { select(t, false); });
+      t.addEventListener('click', function () { select(t, false, true); });
       t.addEventListener('keydown', function (e) {
         if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
         e.preventDefault();
-        select(tabs[(i + 1) % tabs.length], true);
+        select(tabs[(i + 1) % tabs.length], true, true);
       });
     });
 
     document.querySelectorAll('a.apply-btn').forEach(function (a) {
       a.addEventListener('click', function (e) {
         e.preventDefault();
-        select(tabs[1], false);
+        select(tabs[1], false, true);
         document.querySelector('.job-tabs').scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
+    });
+
+    document.querySelectorAll('a.job-pdf').forEach(function (a) {
+      a.addEventListener('click', function () { trackEvent('pdf-download'); });
     });
 
     if (location.hash === '#application') select(tabs[1], false);

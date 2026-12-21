@@ -104,6 +104,12 @@
     if (err) err.hidden = !bad;
   }
 
+  function trackEvent(name) {
+    try {
+      if (window.umami && typeof window.umami.track === 'function') window.umami.track(name);
+    } catch (e) { /* analytics must never break the application flow */ }
+  }
+
   $('apply-citizenship').addEventListener('input', updateVwp);
   $('apply-citizenship').addEventListener('change', updateVwp);
   form.querySelectorAll('input[name="authorization"]').forEach(function (r) {
@@ -140,6 +146,7 @@
     };
     form.querySelector('.after-send textarea').value = buildText(data);
     form.querySelector('.after-send').hidden = false;
+    trackEvent('application-submit');
     api.navigate(buildMailto(data));
   });
 })();

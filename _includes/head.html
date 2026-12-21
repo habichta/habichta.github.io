@@ -79,6 +79,11 @@
 		ga('send', 'pageview');
 	</script>
 	{% endif %}
+	{% if site.theme_settings.umami_website_id %}
+	<!-- Umami Analytics -->
+	<script defer src="{{ site.theme_settings.umami_script_url }}" data-website-id="{{ site.theme_settings.umami_website_id }}" data-host-url="{{ site.theme_settings.umami_host_url }}" data-domains="habichta.com" data-exclude-hash="true"></script>
+	<script defer src="{{ "/assets/js/outbound.js" | relative_url }}"></script>
+	{% endif %}
 	{% if page.url == "/" %}
 	<script type="application/ld+json">
 	{

@@ -27,6 +27,9 @@ theme_settings:
 
   # Scripts
   google_analytics: # Tracking ID, e.g. "UA-000000-01"
+  umami_website_id: "9eb8e7e9-d962-412d-abde-c5cbb71113aa" # Website ID from Umami Cloud: Edit website → Tracking code
+  umami_script_url: "https://hab-edge.cloudflare-unmolded829.workers.dev/s.js" # Cloudflare Worker proxying cloud.umami.is, which ad blockers block
+  umami_host_url: "https://hab-edge.cloudflare-unmolded829.workers.dev" # Same Worker, forwards /api/send to gateway.umami.is
   disqus_shortname:
   katex: true # Enable if using math markup
   search: false # Enable the search feature
