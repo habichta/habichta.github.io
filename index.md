@@ -13,18 +13,19 @@ Before Helpany I worked as a machine learning and software engineer at [ti&m](ht
 
 I hold a B.Sc and M.Sc in Computer Science from [ETH Zurich](https://ethz.ch/en.html), with a focus on distributed systems and machine learning. I wrote my master thesis in the [Learning & Adaptive Systems group](https://las.inf.ethz.ch/) of [Prof. Andreas Krause](https://las.inf.ethz.ch/krausea), chair of the [ETH AI Center](https://ai.ethz.ch/), on deep reinforcement learning with real-world data for the control of PV power plants to improve grid stability, in collaboration with [ABB](https://www.abb.com/global/en/company/stories/wind-solar-energy). Before ETH, I earned a B.A. HSG in Economics from the [University of St. Gallen](https://www.unisg.ch), including an exchange year at the [University of Hong Kong](https://www.hku.hk). After HSG, I interned at the [Swiss National Bank](https://www.snb.ch/en/), working on econometrics and forecasting.
 
-<h2 id="currently-working-on" style="display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap;">Currently working on <a href="https://helpany.com"><img src="/assets/img/helpany-logo.webp" alt="Helpany" width="104" height="27" style="height: 1em; width: auto; display: block;"></a><a class="anchor" href="#currently-working-on" aria-label="Copy link to this section">#</a></h2>
+<h2 id="currently-working-on">Currently working on <a href="https://helpany.com"><picture><source media="(max-width: 768px)" srcset="/assets/img/helpany-heart.webp"><img src="/assets/img/helpany-logo.webp" alt="Helpany" width="104" height="27"></picture></a><a class="anchor" href="#currently-working-on" aria-label="Copy link to this section">#</a></h2>
 
 <ul class="publication-list no-indent">
   <li>
-    Radar-based safety platform for senior living, from a certified, mass-manufactured IoT device to real-time sensor data processing, ML model serving and customer-facing applications. Named one of <a href="https://time.com/collection/best-inventions/2026/helpany-paul/">TIME's Best Inventions of 2026</a> alongside Anthropic's <a href="https://claude.com/product/claude-code">Claude Code</a> and Google DeepMind's <a href="https://deepmind.google/models/synthid/">SynthID</a>.
+    Helpany is a radar-based wellbeing platform for senior living, from a certified, mass-manufactured IoT device to real-time sensor data processing, ML model serving and customer-facing applications. Named one of <a href="https://time.com/collection/best-inventions/2026/helpany-paul/">TIME's Best Inventions of 2026</a> alongside Anthropic's <a href="https://claude.com/product/claude-code">Claude Code</a> and Google DeepMind's <a href="https://deepmind.google/models/synthid/">SynthID</a>.
     <span style="display: block; margin-top: 0.5em;"><strong>Why I work on it:</strong> communities using our platform have reduced falls among their residents by up to 70%. Fewer falls mean less suffering for residents and their families, and lower costs for the communities caring for them, which helps make senior living in the US more affordable.</span>
-    <span style="display: block; margin-top: 0.5em;"><strong>We're hiring</strong> a Senior Software Engineer (Full-Stack, IoT) in Switzerland. <a href="/jobs/">See open roles</a></span>
+    <span style="display: block; margin-top: 0.5em;"><a class="hiring-pill" href="/jobs/"><span class="hiring-dot" aria-hidden="true"></span>We're hiring</a> a Senior Software Engineer (Full-Stack, IoT) in Switzerland.</span>
   </li>
 </ul>
 
 <h2 id="awards">Awards<a class="anchor" href="#awards" aria-label="Copy link to this section">#</a></h2>
 
+<div class="awards-row">
 <ul class="publication-list">
   <li>
     <a href="https://time.com/collection/best-inventions/2026/helpany-paul/"><strong>TIME Best Inventions of 2026</strong></a>: Helpany's radar device Paul, Medical &amp; Healthcare category.
@@ -35,6 +36,8 @@ I hold a B.Sc and M.Sc in Computer Science from [ETH Zurich](https://ethz.ch/en.
     <span class="presentation">McKnight's, 2026</span>
   </li>
 </ul>
+<a class="awards-badge-link" href="https://time.com/collection/best-inventions/2026/helpany-paul/"><img class="awards-badge" src="/assets/img/time-best-inventions-2026.webp" alt="TIME Best Inventions 2026" width="213" height="300"></a>
+</div>
 
 <details class="more-news">
   <summary>Show 1 more award</summary>
@@ -204,6 +207,72 @@ I'm always glad to hear from people working on hard problems where machine learn
     padding-top: 2em;
   }
 
+  #currently-working-on {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    flex-wrap: wrap;
+  }
+
+  #currently-working-on img {
+    height: 1em;
+    width: auto;
+    display: block;
+  }
+
+  /* On mobile the wordmark is swapped for the heart only (see the <picture>
+     element in the heading); a tighter gap keeps the heading on one line */
+  @media (max-width: 768px) {
+    #currently-working-on {
+      gap: 0.35em;
+    }
+
+    #currently-working-on img {
+      height: 0.8em;
+    }
+  }
+
+  /* Badge sits on the right of the award links, top-aligned with the first
+     link and small enough to not add height before "Show 1 more award" */
+  .awards-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 2em;
+  }
+
+  .awards-row .publication-list {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* The anchor is the flex item; display: flex blockifies the img so no
+     inline baseline gap appears around it */
+  .awards-row .awards-badge-link {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  /* Selector needs higher specificity than the global .post-content img
+     { height: auto } rule, otherwise the badge renders at natural size */
+  .awards-row .awards-badge {
+    height: 5em;
+    width: auto;
+    flex-shrink: 0;
+    margin-top: 0;
+  }
+
+  /* On mobile keep the badge beside the first award link (top-aligned with
+     it) instead of stacking it below the whole list */
+  @media (max-width: 600px) {
+    .awards-row {
+      gap: 1em;
+    }
+
+    .awards-row .awards-badge {
+      height: 3em;
+    }
+  }
+
   p.page-footnote {
     margin-top: 3em;
     padding-top: 1.2em;
@@ -308,6 +377,14 @@ I'm always glad to hear from people working on hard problems where machine learn
   h2:hover a.anchor,
   h2 a.anchor:focus-visible {
     visibility: visible;
+  }
+
+  /* Touch devices have no hover, so the anchor would stay invisible but still
+     take up space in the heading; remove it from the layout there */
+  @media (hover: none) {
+    h2 a.anchor {
+      display: none;
+    }
   }
 
   details.more-news summary {

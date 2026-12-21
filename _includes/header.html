@@ -16,13 +16,17 @@
 		</{{ title_tag }}>
 		<span class="title-logos">
 			<a href="https://helpany.com" aria-label="Helpany"><img class="logo-helpany" src="{{ "/assets/img/helpany-heart.webp" | relative_url }}" alt="Helpany" width="55" height="54"></a>
-			<a href="https://ethz.ch/en.html" aria-label="ETH Zurich"><img class="logo-eth" src="{{ "/assets/img/eth-logo.svg" | relative_url }}" alt="ETH Zurich" width="192" height="32"></a>
-			<a href="https://www.unisg.ch" aria-label="University of St. Gallen (HSG)"><img class="logo-hsg" src="{{ "/assets/img/hsg-logo.svg" | relative_url }}" alt="University of St. Gallen (HSG)" width="90" height="100"></a>
+			<a href="https://ethz.ch/en.html" aria-label="ETH Zurich" class="logo-secondary"><img class="logo-eth" src="{{ "/assets/img/eth-logo.svg" | relative_url }}" alt="ETH Zurich" width="192" height="32"></a>
+			<a href="https://www.unisg.ch" aria-label="University of St. Gallen (HSG)" class="logo-secondary"><img class="logo-hsg" src="{{ "/assets/img/hsg-logo.svg" | relative_url }}" alt="University of St. Gallen (HSG)" width="90" height="100"></a>
 		</span>
 	</div>
-	<a class="hiring-pill" href="{{ "/jobs/" | relative_url }}"><span class="hiring-dot" aria-hidden="true"></span>We're hiring</a>
+	<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu">
+		<span class="nav-toggle-bar" aria-hidden="true"></span>
+		<span class="nav-toggle-bar" aria-hidden="true"></span>
+		<span class="nav-toggle-bar" aria-hidden="true"></span>
+	</button>
 	<nav class="site-nav">
-		<ul>
+		<ul id="site-nav-menu">
 			<!-- Other pages -->
 			{% if site.theme_settings.site_navigation_sort %}
 				{% assign site_pages = site.pages | sort: site.theme_settings.site_navigation_sort %}
@@ -56,3 +60,4 @@
 	</nav>
 
 </header>
+<script src="{{ "/assets/js/nav.js" | relative_url }}" defer></script>

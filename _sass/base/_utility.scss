@@ -43,3 +43,36 @@ a.button {
 .disabled {
   opacity: 0.7;
 }
+
+// Hiring pill (used in page content, e.g. the homepage)
+.hiring-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.35em 1.1em;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1d6cc0, #c23a72);
+  color: #fff;
+  font-weight: bold;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(229, 80, 138, 0.35);
+  &:hover {
+    color: #fff;
+    text-decoration: none;
+    background: linear-gradient(90deg, #17599e, #a32f60);
+  }
+}
+.hiring-dot {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: #fff;
+  animation: hiring-pulse 2s ease-in-out infinite;
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+@keyframes hiring-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.6); }
+}

@@ -165,3 +165,15 @@ header {
     color: $link-color;
   }
 }
+
+// On very large screens (4K+), cap the reading column at ~1200px and center it
+// instead of letting the percentage padding stretch content across the display.
+// At 2000px this equals the existing 20% padding, so the transition is seamless.
+@media (min-width: 2000px) {
+  article,
+  .comments,
+  .back-nav {
+    padding-left: calc(50% - 600px);
+    padding-right: calc(50% - 600px);
+  }
+}

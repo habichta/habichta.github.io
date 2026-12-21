@@ -26,6 +26,9 @@ body {
   font-family: $font-family-main;
   font-size: $font-size;
   word-wrap: break-word;
+  // Below this width the header can no longer fit without squashing images;
+  // let the page scroll horizontally instead of compressing the layout
+  min-width: 320px;
 }
 h1, h2, h3, h4, h5, h6 {
   font-family: $font-family-headings;

@@ -1,5 +1,10 @@
 .site-footer {
   @extend %padding-regular;
+  @media (min-width: 2000px) {
+    // Match the capped, centered content column on 4K+ screens
+    padding-left: calc(50% - 600px);
+    padding-right: calc(50% - 600px);
+  }
   display: inline-block;
   text-align: center;
   width: 100%;

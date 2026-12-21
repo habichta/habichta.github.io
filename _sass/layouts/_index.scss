@@ -20,6 +20,11 @@
   .post-teaser {
     // Use tighter vertical spacing for blog list items.
     padding: $padding-x-small $padding-large;
+    @media (min-width: 2000px) {
+      // Cap the teaser column on 4K+ screens, same as the article column
+      padding-left: calc(50% - 600px);
+      padding-right: calc(50% - 600px);
+    }
     @media (max-width: 1000px) {
       padding: $padding-x-small $padding-large / 1.6;
     }

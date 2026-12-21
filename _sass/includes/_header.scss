@@ -3,6 +3,10 @@
   // A percentage here scales with page width, which made the header tall on wide screens
   padding-top: 1em;
   padding-bottom: 1em;
+  // Horizontal padding mirrors the content column (%padding-regular) at every
+  // width so the header stays aligned with the text below it
+  padding-left: $padding-large;
+  padding-right: $padding-large;
   background: $brand-color;
   border-bottom: 1px solid $border-color;
   display: flex;
@@ -10,9 +14,22 @@
   justify-content: space-between;
   flex-wrap: wrap;
   width: 100%;
-  @media (min-width: 1100px) {
-    padding-left: 20%;
-    padding-right: 20%;
+
+  @media (max-width: 1000px) {
+    padding-left: $padding-large / 1.6;
+    padding-right: $padding-large / 1.6;
+  }
+
+  @media (max-width: 576px) {
+    padding-left: $padding-small;
+    padding-right: $padding-small;
+  }
+
+  // On very large screens (4K+), cap the header to the same centered column
+  // as the page content instead of spreading to the display edges
+  @media (min-width: 2000px) {
+    padding-left: calc(50% - 600px);
+    padding-right: calc(50% - 600px);
   }
 
   a {
@@ -30,6 +47,7 @@
     border-radius: 50%;
     object-fit: cover;
     margin-right: 1em;
+    flex-shrink: 0;
   }
 
   .site-title {
@@ -56,10 +74,12 @@
 
     a {
       display: flex;
+      flex-shrink: 0;
     }
 
     img {
       width: auto;
+      flex-shrink: 0;
     }
 
     // Heights differ so the marks read at the same visual weight
@@ -76,40 +96,9 @@
     }
   }
 
-  .hiring-pill {
-    display: inline-flex;
-    margin: 0 auto;
-    align-items: center;
-    gap: 0.45em;
-    padding: 0.35em 1.1em;
-    border-radius: 999px;
-    background: linear-gradient(90deg, #1d6cc0, #c23a72);
-    color: #fff;
-    font-weight: bold;
-    white-space: nowrap;
-    box-shadow: 0 2px 8px rgba(229, 80, 138, 0.35);
-    &:hover {
-      color: #fff;
-      text-decoration: none;
-      background: linear-gradient(90deg, #17599e, #a32f60);
-    }
-  }
-  .hiring-dot {
-    width: 0.5em;
-    height: 0.5em;
-    border-radius: 50%;
-    background: #fff;
-    animation: hiring-pulse 2s ease-in-out infinite;
-    @media (prefers-reduced-motion: reduce) {
-      animation: none;
-    }
-  }
   @media (max-width: 1000px) {
     .branding {
       width: 100%;
-    }
-    .hiring-pill {
-      margin-top: 0.75em;
     }
   }
 
@@ -137,24 +126,15 @@
     }
   }
 
-  // On phones and tablets the pill sits at the end of the nav row instead of on a row of its own
   @media (max-width: 1000px) {
     .site-nav {
       width: auto;
       order: 1;
     }
-    .hiring-pill {
-      order: 2;
-      margin: 0.75em 0 0 auto;
-    }
   }
   @media (max-width: 480px) {
     .site-nav ul {
       gap: 0.7em;
-    }
-    .hiring-pill {
-      gap: 0.35em;
-      padding: 0.3em 0.65em;
     }
   }
 
@@ -195,7 +175,90 @@
     }
 }
 
-@keyframes hiring-pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.4; transform: scale(0.6); }
+// Tablet and phone header: whenever the nav links would wrap onto their own
+// row (at or below 1350px), they collapse behind a burger button instead.
+// Requires JS; without it the nav stays visible in the classic stacked layout.
+.site-header .nav-toggle {
+  display: none;
+}
+
+@media (max-width: 1350px) {
+  .site-header {
+    gap: 0.6em;
+  }
+
+  .js .site-header .branding {
+    width: auto;
+  }
+
+  .js .site-header .nav-toggle {
+    order: 2;
+    display: inline-flex;
+    flex-shrink: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 2.5em;
+    height: 2.5em;
+    margin-left: auto;
+    padding: 0;
+    border: 1px solid $border-color;
+    border-radius: 0.3em;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .js .site-header .nav-toggle-bar {
+    display: block;
+    width: 1.25em;
+    height: 2px;
+    background: $header-link-color;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  // The burger morphs into a close icon while the menu is open
+  .js .site-header.nav-open .nav-toggle-bar:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .js .site-header.nav-open .nav-toggle-bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .js .site-header.nav-open .nav-toggle-bar:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  .js .site-header .site-nav {
+    display: none;
+    order: 4;
+    width: 100%;
+  }
+
+  .js .site-header.nav-open .site-nav {
+    display: block;
+  }
+
+  .js .site-header.nav-open .site-nav ul {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9em 1.25em;
+    width: 100%;
+    padding-top: 0.75em;
+  }
+}
+
+// The ETH and HSG marks stay visible on tablets and large phones; only small
+// phones drop them, where branding plus the burger would no longer fit
+@media (max-width: 480px) {
+  .site-header .title-logos .logo-secondary {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .site-header .nav-toggle-bar {
+    transition: none;
+  }
 }
