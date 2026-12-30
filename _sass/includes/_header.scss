@@ -175,6 +175,67 @@
     }
 }
 
+// The auto margin keeps the pill next to the nav links, or next to the burger
+// once they collapse
+.site-header .hiring-pill {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: #fff;
+
+  .icon {
+    display: none;
+  }
+}
+
+@media (min-width: 1351px) {
+  .site-header .hiring-pill {
+    margin-right: 1.25em;
+  }
+}
+
+// The full label no longer fits between the logos and the burger here, so the
+// pill shrinks to a round icon the size of the burger
+@media (max-width: 800px) {
+  .site-header .hiring-pill {
+    position: relative;
+    justify-content: center;
+    width: 2.5em;
+    height: 2.5em;
+    padding: 0;
+
+    .icon {
+      display: block;
+    }
+
+    .hiring-dot,
+    .hiring-label {
+      display: none;
+    }
+
+    // Stands in for the pulsing dot, which is hidden along with the label
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      border: 2px solid #c23a72;
+      border-radius: 50%;
+      pointer-events: none;
+      animation: hiring-ring 2s ease-out infinite;
+      @media (prefers-reduced-motion: reduce) {
+        display: none;
+      }
+    }
+  }
+}
+
+@keyframes hiring-ring {
+  0% { opacity: 0.8; transform: scale(1); }
+  70%, 100% { opacity: 0; transform: scale(1.4); }
+}
+
 // Tablet and phone header: whenever the nav links would wrap onto their own
 // row (at or below 1350px), they collapse behind a burger button instead.
 // Requires JS; without it the nav stays visible in the classic stacked layout.
@@ -201,7 +262,6 @@
     gap: 4px;
     width: 2.5em;
     height: 2.5em;
-    margin-left: auto;
     padding: 0;
     border: 1px solid $border-color;
     border-radius: 0.3em;
@@ -254,6 +314,43 @@
 @media (max-width: 480px) {
   .site-header .title-logos .logo-secondary {
     display: none;
+  }
+}
+
+// Tighter branding, so the hiring icon and the burger stay on the same row
+@media (max-width: 650px) {
+  .site-header {
+    gap: 0.4em;
+
+    .avatar {
+      margin-right: 0.6em;
+    }
+
+    .title-logos {
+      margin-left: 0.6em;
+      padding-left: 0.6em;
+    }
+  }
+}
+
+@media (max-width: 359px) {
+  .site-header {
+    gap: 0.3em;
+
+    .avatar {
+      margin-right: 0.4em;
+    }
+
+    .title-logos {
+      margin-left: 0.4em;
+      padding-left: 0.4em;
+    }
+  }
+
+  .site-header .hiring-pill,
+  .js .site-header .nav-toggle {
+    width: 2.25em;
+    height: 2.25em;
   }
 }
 
