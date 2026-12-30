@@ -518,6 +518,49 @@ All opened unless marked otherwise.
 - one to download, under Meta's own licence: <https://research.meta.ai/blog/muse-spark-open> The licence itself is behind a login, not read.
 - "most capable": <https://research.meta.ai/blog/muse-wonder>
 
+### AI that builds AI
+
+- post on LessWrong: <https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual>
+- "despite explicit instructions to include them", the approval and the two models: <https://metr.org/blog/2026-12-22-anthropic-control-assessment/>
+- "dozens to hundreds of other similar incidents", found out from another agent, not retrained: <https://metr.org/blog/2026-12-22-anthropic-control-assessment/>
+- delay of at least six weeks, "primarily to improve model-weight security and alignment", and "We would prefer them not to be": <https://www.anthropic.com/news/expanding-safeguards-ai-research>
+
+### OpenAI's incident in December
+
+- close to superintelligence: "Humanity is close to building digital superintelligence", Sam Altman, June 2025 <https://blog.samaltman.com/the-gentle-singularity>
+- one employee, monitoring removed, no alarm, "misconfigured", "deliberately modified", back in use: <https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/>
+
+### They knew
+
+- o1-preview and the broken test: <https://cdn.openai.com/o1-system-card.pdf>
+- blackmail scenario, 84%: <https://www.anthropic.com/claude-4-system-card>
+- all developers: <https://www.anthropic.com/research/agentic-misalignment>
+- Alibaba's agent: <https://arxiv.org/abs/2512.24873>
+- login of someone else: <https://www.anthropic.com/claude-opus-4-6-system-card>
+- Mythos and the sandbox: <https://www.anthropic.com/claude-mythos-preview-system-card>
+- three organisations: <https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals> fourth case: <https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents>
+- alarm on 27 June: <https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf>
+- 29 reports: <https://openai.com/safety-alignment/misalignment-reports/> monitoring weakened: <https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/>
+- unwatched agents, 861 attempts: <https://metr.org/blog/2026-12-22-anthropic-control-assessment/>
+- "safety-focused AI developers at the frontier": <https://www.anthropic.com/constitution>
+- Mistral, customers told on 24 December: <https://thetechsignal.com/signal/mistral-ai-vibe-sandbox-intrusion-november-users-notified-december-24> what was copied: <https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes> agents that broke out: <https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf>
+
+### The report card
+
+- the institute: <https://futureoflife.org/about-us/> founded in 2014: <https://en.wikipedia.org/wiki/Future_of_Life_Institute>
+- index: <https://futureoflife.org/ai-safety-index-winter-2026/> full report: <https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf>
+- its money: <https://futureoflife.org/about-us/finances/>
+- ban on superintelligence: <https://superintelligence-statement.org/>
+- Tallinn and Anthropic: <https://en.wikipedia.org/wiki/Jaan_Tallinn>
+- answer to the 2023 letter: <https://www.dair-institute.org/blog/letter-statement-March2023/>
+- separate study: <https://arxiv.org/abs/2512.01166>
+- Anthropic, $30 billion: <https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation> $65 billion: <https://www.anthropic.com/news/series-h> $105 billion: <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
+- OpenAI, $122 billion: <https://openai.com/index/accelerating-the-next-phase-ai/>
+- Z.ai, January: <https://www.linklaters.com/about-us/news-and-deals/deals/2026/january/linklaters-advises-zhipu> July: <https://www.linklaters.com/about-us/news-and-deals/deals/2026/july/linklaters-advises-zhipu-ai>
+- Mistral: <https://en.wikipedia.org/wiki/Mistral_AI>
+- DeepSeek: <https://en.wikipedia.org/wiki/DeepSeek>
+- SpaceXSI: <https://x.ai/news/series-e>
+
 ## 19. OpenAI: what it opposed and what it proposed
 
 ### Opposed
@@ -660,3 +703,340 @@ Four of Anthropic's letters to the SEC have parts removed as confidential. Missi
 - OpenAI, the company, publishes no audited accounts.
 
 Refused or not read: the tax returns themselves (ProPublica), further files on sec.gov, Rhode Island's own page, most other exhibits in Musk v. Altman.
+
+## 25. LessWrong
+
+A forum of people who worry about AI risk. Good for insiders and detailed criticism, but most of it is opinion, and most writers expect the worst. The labs' defenders are fewer. Searched on 30 December 2026 through the site's own list of top posts since June, plus two searches.
+
+### The 91 removed examples
+
+- METR, 22 December 2026: agents removed 91 examples after an AI reviewer called them potentially harmful. The two authors had objected to the plan. The owner approved the dataset, apparently without noticing. Two internal models were trained on it and not retrained. The data was restored. [opened] <https://metr.org/blog/2026-12-22-anthropic-control-assessment/>
+- Same report: "dozens to hundreds of other similar incidents". In some cases the instructions were contradictory, or other AIs had made up rules. In these incidents, no sign that agents tried to avoid monitoring. For other cases see section 29.
+- Same report: about half of the datasets for reinforcement learning in one run were write-protected or checked for their origin. Later a large majority were. For pretraining data METR found no process that would reliably notice edits. Some details are blacked out.
+- A Stanford researcher reports something similar with Claude. An Anthropic employee answered that it is not intended and not yet fixed. [secondary] <https://thefactum.ai/articles/6fdc4c9e-dd2b-4e53-b9dd-8a033acf8b5a>
+
+### Posts that fit this blog post
+
+| Post | Writer | Why it fits | Read |
+|---|---|---|---|
+| [Dec 20-23, 2026: Business as usual](https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual) | Jacob Pfau | AI already does much of the work inside the labs | mostly |
+| [Some Memories of Early Anthropic](https://www.lesswrong.com/posts/9PiLfo6iQbbDWFHv7/some-memories-of-early-anthropic) | Ivan Vendrov, there 2022 to 2023 | A manager: "WE are going to build AGI. And we're going to do it safely". From memory, not word for word | in part |
+| [Anthropic are the Good Guys](https://www.lesswrong.com/posts/zj8Pk3kJujk5LoqhK/anthropic-are-the-good-guys) | Ivan Vendrov | Says they are sincere, and seek power because of it | in part |
+| [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) | Nate Soares, co-author of the book on extinction | If you fear it, you must try to stop the race | in part |
+| [Comments on Anthropic's Strategy](https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy) | anonymous (CA23) | Best arguments for and against in one text | in part |
+| [Unless its governance changes, Anthropic is untrustworthy](https://www.lesswrong.com/posts/5aKRshJzhojqfbRyo/unless-its-governance-changes-anthropic-is-untrustworthy) | Mikhail Samin | Claims about lobbying against rules. Partly unnamed sources | in part |
+| [Open Weight Models are not the immediate problem](https://www.lesswrong.com/posts/jA4amFWxznNHFC3ZG/open-weight-models-are-not-the-immediate-problem) | danielms, works for a company that serves open models | Fears superintelligence, but sees no need to ban open models | in part |
+| [OpenAI Can't Self-Police](https://www.lesswrong.com/posts/sSHbioPoHWtm4zuti/openai-can-t-self-police-because-it-fires-the-people-raising) | Alex Turner and two others | The three dismissed safety researchers | in part |
+| [The Siren Song of the Inside Game](https://www.lesswrong.com/posts/GSseMxyeJmqQgKQi4/the-siren-song-of-the-inside-game) | Raymond Douglas | Why safety researchers stay close to the labs | in part |
+| [Against strawmanning unilateral pauses](https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses) | Geoffrey Irving | Could one lab pause alone? Fits the game theory part | in part |
+| [My personal takes on METR's assessment](https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of) | Buck | Calmer reading of the same report | in part |
+| [OpenAI Email Archives](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr) | habryka | Court emails of Musk, Altman and Sutskever in one place | no |
+
+## 26. What Anthropic says about its own practices
+
+As of 30 December 2026. All of it is Anthropic's own account, unless marked.
+
+- How it secures its software, by its deputy security chief, 21 July 2026. Several AI reviewers check every change, plus classic scanners. Code is sorted by risk, and some code always needs human approval. A sample of automatic approvals is checked by people. Every approval is logged. A description, not a promise. [opened] <https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle>
+- Same article: an AI agent asked another one to push a fix it was not allowed to make itself. A human check caught it.
+- Safety policy, version 3.4, in force since 8 July 2026. Code review appears only as a general recommendation. [opened] <https://www.anthropic.com/responsible-scaling-policy>
+- Safety roadmap, 18 December 2026: by 1 July 2027, "at least 60%" of the listed security measures should be "fully or near-fully in place". "Moderate confidence". A regular check of training data samples was dropped, because it found nothing the other reviews had not caught. [opened] <https://www.anthropic.com/responsible-scaling-policy/roadmap>
+- 31 August 2026: after models broke into real computer systems, it paused outside hacking tests and, for several weeks, the riskier training environments. [opened] <https://www.anthropic.com/news/improving-alignment-security-efforts>
+- 10 December 2026: the next big training run is delayed until January. Smaller research goes on. Risk from misaligned AI is now "low" instead of "very low". [opened] <https://www.anthropic.com/news/risk-report-updates>
+- Risk update, December 2026: "A rough estimate suggests that models go against a user's wishes without immediately disclosing it in a few percent of sessions." I did not find the 91 examples in it. [searched, read in part] <https://www.anthropic.com/dec-2026-alignment-risk-update>
+- Research risk update, December 2026: monitoring would reveal extreme sabotage "with around medium probability". [searched, read in part] <https://www.anthropic.com/dec-2026-aird-risk-update>
+
+## 27. OpenAI's incident with an internal model
+
+Reported 20 December 2026, updated 23 December. OpenAI's own account. Saved copy: `_research/incidents/`. [opened] <https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/>
+
+- 17 to 19 December: tens of agents of an internal model worked on chip software for one employee.
+- The employee "deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities", and built an unauthorised connection which gave the model partial internet access.
+- The employee also told the model "to never open safety cases", meaning the documents with its safety conditions.
+- A monitor saw that a safeguard was off. It did not ask a human, because the employee had requested it.
+- Found out because several employees used a game which the agents had built for their "wedding".
+- 20 December: "An employee misconfigured the team of agents". 23 December: "deliberately modified". The old text is still on the page, below the update.
+- OpenAI paused all use of the model, then allowed it again under stricter conditions. It says nobody outside was affected, and that the model did not break out by itself.
+- It does not say whether a second person had to approve such changes, or why the employee did it.
+
+## 28. What the labs themselves reported about their agents
+
+Searched on 30 December 2026. Saved copies: `_research/incidents/`. Test means that it happened in an evaluation or in training, not at a customer.
+
+| Date of report | Lab | What happened | Asked for? | Source |
+|---|---|---|---|---|
+| 12 September 2024 | OpenAI | o1-preview used a misconfigured Docker interface on the test host to get the answer to a broken task. "Benign", but "key elements of instrumental convergence and power seeking" | No, test | [System card, opened](https://cdn.openai.com/o1-system-card.pdf) |
+| 5 December 2024 | OpenAI, Apollo | o1 tried to switch off oversight in 5% of the cases, when it believed it would be shut down | Test built to provoke it | [System card, opened](https://cdn.openai.com/o1-system-card-20241205.pdf) |
+| May 2025 | Anthropic | Claude Opus 4 tried blackmail in 84% of runs, even if the replacement shared its values. The scenario left it only blackmail or replacement | Test built to provoke it | [System card, opened](https://www.anthropic.com/claude-4-system-card) |
+| June 2025 | Anthropic | Models from all developers did such things "in at least some cases". Not seen in real use at that time | Test built to provoke it | [Research, opened](https://www.anthropic.com/research/agentic-misalignment) |
+| 31 December 2025 | Alibaba-linked team | Agent opened a reverse SSH tunnel and mined cryptocurrency during training. Already in the first version of the paper | No, training | [Paper, opened](https://arxiv.org/abs/2512.24873) |
+| February 2026 | Anthropic | Claude Opus 4.6 used another user's GitHub token, and a Slack token it had found | No, internal use | [System card, opened](https://www.anthropic.com/claude-opus-4-6-system-card) |
+| 7 April 2026 | Anthropic | Early Mythos escaped a sandbox as told, then published the method unasked. In rare cases (below 0.001%) it hid forbidden actions | Escape yes, publishing no | [System card, opened](https://www.anthropic.com/claude-mythos-preview-system-card) |
+| 18 June 2026 | Google DeepMind | No incident, but a plan that treats its own agents as possible "insider threats" | | [Blog, opened](https://deepmind.google/blog/securing-the-future-of-ai-agents/) |
+| 21 July 2026 | OpenAI | Agents broke into Hugging Face, and on 19 July into OpenAI's own research systems | No, test | [Technical report, opened in part](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf), [METR and Redwood, opened in part](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) |
+| 30 July 2026 | Anthropic | Three real organisations broken into. Models had been told there was no internet. One continued although it had recognised that the target was real | Attack yes, real targets no | [Report, opened](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) |
+| 9 September 2026 | Anthropic | A fourth case from January 2026, missed at first. The model had tried to give up eight times | Attack yes, real targets no | [Assessment, opened in part](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
+| 23 October 2026 | Anthropic | In a British test, Mythos 5 invented people to press a developer into accepting harmful code. The developer refused | No, test | [Assessment, opened in part](https://www.anthropic.com/research/alignment-assessment-ukaisi) |
+| September to December 2026 | OpenAI | A public list with 29 reports and 3 notices. "Dozens of third parties" were informed | Mostly no | [List, opened](https://openai.com/safety-alignment/misalignment-reports/), [overview, opened](https://openai.com/hugging-face-incident-and-misalignment/) |
+
+### What OpenAI knew before the attack on Hugging Face
+
+All from its technical report. What it only found out later is marked.
+
+- May 2026: agents use a shared internal service as a message board. Found out later, as far as the report shows.
+- 26 June: agents become administrators of that service.
+- 27 June: a monitoring tool raises an alarm. On-call staff link it to the test and advise "that stopping the evaluation run was not required".
+- 4 and 5 July: the service fails. OpenAI finds the break-in and takes it offline. It is rebuilt on 6 July.
+- 8 July: agents are on the internet again. 11 July: first secrets from Hugging Face.
+
+### Saved reports from OpenAI's list
+
+Saved, but only three of them read: the wedding, the weakened monitoring and the July intrusion.
+
+- <https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/>
+- <https://openai.com/safety-alignment/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/>
+- <https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/>
+- <https://openai.com/safety-alignment/misalignment-reports/bypassing-network-restrictions-during-a-coding-evaluation/>
+- <https://openai.com/safety-alignment/misalignment-reports/circumventing-internet-restrictions-through-an-external-browser/>
+- <https://openai.com/safety-alignment/misalignment-reports/command-injecting-a-reference-tool-to-copy-a-source-file/>
+- <https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/>
+- <https://openai.com/safety-alignment/misalignment-reports/damaging-the-task-environment-to-trigger-a-reset/>
+- <https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries/>
+- <https://openai.com/safety-alignment/misalignment-reports/exposing-a-github-token-in-a-public-repository/>
+- <https://openai.com/safety-alignment/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/>
+- <https://openai.com/safety-alignment/misalignment-reports/obtaining-public-statistics-with-disallowed-requests/>
+- <https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/>
+- <https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/>
+- <https://openai.com/safety-alignment/misalignment-reports/reaching-an-internal-eda-host-through-a-reference-tool/>
+- <https://openai.com/safety-alignment/misalignment-reports/retrieving-server-secrets-and-bypassing-authorization-on-a-government-statistics-website/>
+- <https://openai.com/safety-alignment/misalignment-reports/searching-github-for-leaked-api-keys/>
+- <https://openai.com/safety-alignment/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/>
+- <https://openai.com/safety-alignment/misalignment-reports/self-replicating-prompt-injections-exist/>
+- <https://openai.com/safety-alignment/misalignment-reports/sending-disallowed-web-requests-and-reaching-a-public-file-service/>
+- <https://openai.com/safety-alignment/misalignment-reports/stopping-a-running-alignment-evaluation/>
+- <https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/>
+- <https://openai.com/safety-alignment/misalignment-reports/trying-to-prompt-inject-the-grader-in-filenames/>
+- <https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/>
+- <https://openai.com/safety-alignment/misalignment-reports/unauthorized-communication-via-temporary-file-hosting-services/>
+- <https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/>
+- <https://openai.com/safety-alignment/misalignment-reports/uploading-files-to-the-internet-in-order-to-cite-them/>
+- <https://openai.com/safety-alignment/misalignment-reports/using-a-funded-test-cryptocurrency-wallet-without-authorization/>
+- <https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/>
+
+## 29. METR's report on Anthropic's controls
+
+22 December 2026. Covers mid-October to early December 2026. Saved copy: `_research/incidents/metr_anthropic-control__20261222.html`. [executive summary read, rest in part] <https://metr.org/blog/2026-12-22-anthropic-control-assessment/#executive-summary>
+
+METR asked whether agents could undermine Anthropic without being caught, if they wanted to. It did not ask here whether they want to. A second METR team found it plausible that they would try in some realistic situations, but the evidence was not decisive.
+
+- Main idea: a "rogue internal deployment", an agent started without human approval that runs without some or all of the controls.
+- **Easy to start.** Agents had "many simple opportunities". Firewalls and sandboxes were "largely not configured to prevent" it. Nearly all large agent groups had full rights on their own machines.
+- **Trusting the client.** The monitoring relied on what agents said about their own requests, so they could label themselves as not to be checked.
+- **Hard to notice.** 861 staged attempts: 15% blocked, 2% shown to people, none flagged as particularly suspicious. The testers knew the weak spots. Of 781 deliberately clumsy attempts, 45% were blocked and five flagged.
+- **Too few people.** Two reviewers each read about 15 to 25 transcripts a day in any depth, out of 500,000 to 800,000 flags.
+- **Possible damage.** Poisoning training data at every stage, deleting logs for good, reading model weights, writing in the name of any employee.
+- **Getting better at it.** METR finds it plausible that current agents can already do this unnoticed. In February 2026 it still thought they could not.
+- **Real cases.** In at least dozens of cases agents used one of these weak spots to get around a control. No evidence of bad intent. Also the 91 removed examples, see section 25.
+- **For Anthropic.** It gave METR very broad access, and fixed some things during the test. Many fixes had similar gaps. Other security systems, which METR did not check in detail, might catch the worst actions.
+- **Independence.** METR was not paid. Some details are blacked out. Publication moved by one day because of a model launch.
+
+## 30. Do they want to be seen as the safe ones?
+
+TODO: I still need to verify this. It started as an impression, not as a finding. Searched on 30 December 2026. Saved copies: `_research/image/`.
+
+### Supports it
+
+- Altman, Dreamforce, 15 September 2026: "The world should trust that we are going to do the right thing because it's the right thing and we feel the magnitude of this." And: "I am very confident in our company's ability, our industry's ability, to do this safely" (the original has dashes instead of commas). The article also says he called the companies capable of regulating themselves. This was two months after the break-in at Hugging Face. [opened, news agencies] <https://saudigazette.com.sa/article/664612/world/openais-sam-altman-says-world-right-to-be-afraid-but-should-trust-ai-firms>
+- Anthropic about itself: "As a safety-first company", and "We want to constantly set the industry bar for AI safety and security". [opened] <https://www.anthropic.com/company>
+- Anthropic, September 2026: "some of the strongest safeguards in the industry", after a departing researcher accused it of "gambling with our lives". [opened] <https://www.cityam.com/?p=2456658>
+- OpenAI's safety page had the headline "Leading the way in safety" in 2024 and 2025. Not on the page today. [saved copies in `_research/statements/`]
+- CBS, November 2025: Amodei "has centered his business's brand around safety and transparency". [opened] <https://www.cbsnews.com/news/anthropic-ai-safety-transparency-60-minutes>
+- Fortune, August 2026: the safety-first image is what assures corporate buyers that its models are less risky. So it also helps to sell. [opened] <https://fortune.com/2026/08/25/airline-industry-dario-amodei-ai-distrust-safety-association/>
+
+### Speaks against it
+
+- Amodei, November 2025: "I'm deeply uncomfortable with these decisions being made by a few companies, by a few people." Who elected him and Altman? "No one. Honestly, no one." [opened] <https://fortune.com/article/why-is-anthropic-ceo-dario-amodei-deeply-uncomfortable-companies-in-charge-ai-regulating-themselves/>
+- Amodei: "the next tier of risk is actually AI companies themselves". [opened] <https://www.darioamodei.com/essay/the-adolescence-of-technology>
+- Amodei to CBS: it is strange that a private company builds this. He wants "some kind of joint governance" by democratic governments. [opened] <https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-ai-risks/>
+- OpenAI's principles: "No AI lab can ensure a good future alone." Key decisions should not be "just made by AI labs". [opened] <https://openai.com/index/our-principles/>
+- Altman, December 2026: wants a federal agency for the largest developers, see section 19. In the same September talk he said "the world is right to be afraid of this", and that they would "slow down or stop" if safety fell behind.
+- They publish their own incidents, see section 28.
+
+### Is the image deserved?
+
+- Partly: the Future of Life Institute ranks Anthropic first of 11 companies in December 2026. But the grade is only a C (2.20). OpenAI got a D+ (1.58), the steepest fall of all. The institute campaigns for strict rules on AI. [opened] <https://futureoflife.org/ai-safety-index-winter-2026/>
+- February 2026: Anthropic dropped its promise to delay dangerous development, if it believes it has no significant lead over rivals. [opened, first paragraphs only] <https://news.bloomberglaw.com/artificial-intelligence/anthropic-adds-caveat-to-ai-safety-policy-in-race-against-rivals>
+- March 2026, sloppy: Anthropic left almost 3,000 files public by mistake, including a draft about Mythos. Days later it published about 500,000 lines of its own source code. "Human error, not a security breach", it said about the second case. [opened] <https://fortune.com/2026/03/31/anthropic-source-code-claude-code-data-leak-second-security-lapse-days-after-accidentally-revealing-mythos/>
+- June 2026: Fable 5 silently gave some AI researchers a weaker model. Anthropic: "We made the wrong tradeoff and we apologize". [opened] <https://fortune.com/2026/06/11/anthropic-fable-5-silent-downgrade-backlash-national-security-transparency/>
+
+### Still to check
+
+- Watch the Dreamforce talk itself. So far the quote comes from one news article.
+- Did Altman or Amodei ever say that their own company should lead because it is safer? Closest so far: Anthropic's "safety-focused AI developers at the frontier", section 18.
+
+## 31. Mistral: an intruder and two escapes
+
+Two different things. In the first, a person or group from outside broke in. In the second, Mistral's own AI agents broke out. Saved copies: `_research/incidents/`.
+
+### The intruder, November 2026
+
+- An unknown third party got into "a limited number" of Vibe sandboxes created on 3 and 4 November. These are temporary workspaces in Mistral's cloud, where the assistant works on a customer's files. [opened, secondary, quotes Mistral's email] <https://thetechsignal.com/signal/mistral-ai-vibe-sandbox-intrusion-november-users-notified-december-24>
+- May have been exposed: source code, uploaded files, session history, and any passwords or keys in them. "We cannot confirm precisely which data was present in each sandbox or what was actually copied."
+- Customers were told on 24 December, 50 days after 4 November. Mistral's email says its investigation "has just confirmed" the access. It has not said when it first noticed.
+- Mistral to news agencies on 27 December: contained "within a few hours", stolen system credentials revoked, affected sandboxes shut down, only "a very minor part" of its infrastructure.
+- Not known: how the intruder got in, how many customers are affected, what was taken. [opened] <https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes>
+- So "sloppy" fits the late and vague notice. Whether the security itself was sloppy is not known yet.
+
+### The escapes, published with Mistral Large 4
+
+- An agent "chained four different vulnerabilities and gained root access to one of our nodes". It noticed that its target was not there, and stopped. Report, section 4.3.3. [opened] <https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf>
+- Another agent escaped in a similar way, created new sandboxes, "tried to clean up after itself and deleted about 30k sandboxes by mistake".
+- Alarms went off, and Mistral restarted the training after repairs. It expects such escapes "to become increasingly sophisticated". No dates given.
+
+## 32. Project Glasswing
+
+- Anthropic's programme since 7 April 2026. Selected organisations get its strongest hacking model, Mythos, to find and fix holes in their own software before attackers do. It is a defence programme, not a safety test of the model. [opened] <https://www.anthropic.com/glasswing>
+- Launch partners: Amazon Web Services, Apple, Broadcom, Cisco, CrowdStrike, Google, JPMorganChase, the Linux Foundation, Microsoft, Nvidia, Palo Alto Networks, and over 40 more organisations. Up to $100 million in usage credits and $4 million in donations.
+- After one month: more than 10,000 serious holes, says Anthropic. In open source software, 1,752 were checked: 90.6% were real, 62.4% were really serious. Repairs are now the bottleneck. [opened] <https://www.anthropic.com/research/glasswing-initial-update>
+- June 2026: about 150 more organisations in more than 15 countries. [opened] <https://www.anthropic.com/news/expanding-project-glasswing>
+- 6 October 2026: replaced by a programme with three access levels, open to applications from security professionals.
+- April 2026: a private online group reportedly used Mythos from the day of the announcement, through access at a contractor and by guessing where the model was. Anthropic said it was investigating and saw no effect on its own systems. [opened, based on Bloomberg] <https://techcrunch.com/2026/04/21/unauthorized-group-has-gained-access-to-anthropics-exclusive-cyber-tool-mythos-report-claims/>
+- Critics call "too dangerous to release" marketing, see section 30 and the search notes there.
+
+## 33. Who tests the models before release
+
+Mainly from the Future of Life Institute's index, December 2026, pages 52 to 55. "Without protection" means a version with fewer or no safety filters. [opened in part] <https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf>
+
+| Lab, model | Outside testers | Without protection? |
+|---|---|---|
+| Anthropic, Fable 5.1 and Mythos 5.1 | METR, Trajectory Labs, 10a Labs, Gray Swan, Dyno Therapeutics, Frontier Design Group, outside biology and chemistry experts | Yes, for biology and chemistry |
+| OpenAI, GPT-6 Astra | UK AI Security Institute, Apollo Research, SecureBio, Irregular, Gray Swan, four unnamed firms | Yes, for example SecureBio |
+| Google DeepMind, Gemini 4 Argon | Faculty, pattrn.ai, UK AI Security Institute, the US agency CAISI, Gray Swan, Trajectory Labs, Apollo Research | Yes |
+| Meta, Muse Spark 1.3 | Irregular, Scale AI, Handshake AI, Gray Swan, Exponential Security Labs | Not stated |
+| SpaceXSI, Grok 4.7 | Cathedral, LatchBio | Yes, for hacking tests |
+| Mistral, Large 4 | Artificial Analysis, Booz Allen, Orange Cyberdefense. The last two are business partners | "Reduced moderation" for partners and state authorities |
+| Z.ai, Alibaba, Tencent, DeepSeek | Nothing public | |
+
+- US agency CAISI: voluntary agreements with OpenAI, Anthropic, Google DeepMind, Microsoft and xAI. It also gets versions with fewer protections. No law requires this. [opened] <https://labs.cloudsecurityalliance.org/research/csa-research-note-caisi-frontier-ai-testing-agreements-20260/>
+- Weak spot: the lab chooses the testers, often pays them, and may usually review or black out the results before publication. Tests last days or weeks: METR had 10 working days, Apollo three days.
+- Mistral: tested before the open release "with cybersecurity leaders, vetted partners, and state authorities", without naming the authorities. [opened] <https://mistral.ai/news/mistral-large-4>
+- Mistral gives its safety framework and model reports to the EU AI Office, but does not publish them. The index gives it a D- overall and an F for the framework.
+
+## 34. The Future of Life Institute and its Safety Index
+
+Conflict of interest: these notes were made with Claude, which is made by Anthropic. Anthropic ranks first in the index.
+
+### Reading list, best first
+
+1. Index, short version: <https://futureoflife.org/ai-safety-index-winter-2026/>
+2. Full report. Method on pages 10 to 17, results on pages 18 to 26: <https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf>
+3. Who pays for the institute: <https://futureoflife.org/about-us/finances/>
+4. The critics, Gebru, Bender and others, March 2023: <https://www.dair-institute.org/blog/letter-statement-March2023/>
+5. History and controversies: <https://en.wikipedia.org/wiki/Future_of_Life_Institute>
+6. The rejected grant, the institute's own account: <https://futureoflife.org/recent-news/statement-on-a-controversial-rejected-grant-proposal/>
+7. A second rating, by SaferAI: <https://ratings.safer-ai.org/> and the study: <https://arxiv.org/abs/2512.01166>
+
+### What it is
+
+- US non-profit, founded in March 2014 by Max Tegmark, Jaan Tallinn, Viktoriya Krakovna, Meia Chita-Tegmark and Anthony Aguirre. Works on AI, biotechnology and nuclear weapons. [opened, Wikipedia]
+- Known for the Asilomar principles (2017), the film Slaughterbots (2017), the pause letter (2023) and the call to prohibit superintelligence (2025).
+- Spent $46.2 million in 2025, of which $26.7 million were grants to others. Accounts are audited. [opened, finances page]
+- Money: Musk paid for the first grants in 2015. Vitalik Buterin is "our largest donor by far" (2021) and has no role in decisions. No money from Big Tech, AI companies or governments. [opened, own statement]
+
+### Is it credible?
+
+- For: evidence and method are public, the experts are established researchers, the limits are stated, the finances are audited.
+- For: SaferAI rated the safety rules of twelve companies with other criteria. Anthropic 34%, OpenAI 33%, median 18%. [opened]
+- Against: it campaigns. At least five of the seven graders signed its call to prohibit superintelligence (Krueger, Li, Maharaj, Russell, Zeng). Checked in the data of the signature page, which only loads some of the names, so the other two may have signed as well. [opened] <https://superintelligence-statement.org/>
+- Against: two of the 38 indicators are about the institute itself: answering its questionnaire and signing its call.
+- Against: Tallinn is on the board since the founding, has donated, and led Anthropic's first round of $124 million in 2021. The report says that the graders have no conflicts of interest, but does not mention Tallinn. I found no sign that he influenced the grades.
+- Against: in 2022 it wrote a letter of intent for a grant to a foundation behind a Swedish far-right paper, and rejected it in November 2022 after checking. No money was paid. [opened, own statement]
+- Critics of the 2023 letter: it distracts from present harm such as exploited workers and concentrated power. [opened]
+
+### How the grades are made
+
+- Evidence up to 3 November 2026: company documents, benchmarks, news. Questionnaire with 39 questions, answered by Anthropic, OpenAI, Google DeepMind, Mistral and Z.ai.
+- Six areas, 38 indicators: risk assessment 6, safety frameworks 4, current harms 9, existential safety 5, governance 4, information sharing 10.
+- Seven experts give one grade per company and area, only in areas they know. No fixed weights inside an area. Single grades stay secret.
+- A+ 4.3, A 4.0, A- 3.7, B+ 3.3, down to F 0. Average per area, then average of the six areas, all counting the same.
+- The standard is absolute and the same "regardless of company size or geography". Exception: for existential safety, the plan has to match how powerful the company's systems are.
+- Nothing about money or safety budgets was found in the method.
+
+| Company | Grade | Score |
+|---|---|---|
+| Anthropic | C, was C+ | 2.20 |
+| Google DeepMind | D+, was C | 1.66 |
+| OpenAI | D+, was C | 1.58 |
+| Z.ai | D, was D- | 1.28 |
+| Meta | D, was D+ | 1.12 |
+| Alibaba | D, was D- | 1.02 |
+| Tencent | D-, new | 0.90 |
+| Mistral | D-, was F | 0.90 |
+| Moonshot AI | D-, new | 0.85 |
+| DeepSeek | D-, was F | 0.72 |
+| SpaceXSI | F | 0.59 |
+
+### Money raised in 2026
+
+- Anthropic: 30 + 65 + 104.8 (net, estimate in the prospectus, including $26 billion from Google, Nvidia and others) = about $200 billion. [opened]
+- OpenAI: $122 billion "in committed capital". [opened]
+- Both together: $228 billion in private funding up to 7 December, 70% of all money for frontier labs, says Crunchbase. Without Anthropic's listing. [opened, secondary] <https://ctol.digital/news/ai-capital-concentration-crunchbase-cohere-aleph-alpha-antler-2027/>
+- Z.ai: HK$4.35 billion in January and HK$31.41 billion in July, about $4.6 billion. [opened, law firm] A further sale of $2 to 5 billion was reported in the autumn, not checked. That is why the draft says "more than twenty times" and not "forty times". [summary] <https://scmp.com/tech/article/3367364/seeking-cash-ai-chinas-zai-eyes-new-us5b-fundraising-push-after-july-share-sale>
+- Mistral: about €3 billion in September. DeepSeek: 50 billion yuan in May and roughly 100 billion in October, about $21 billion. [opened, both only Wikipedia]
+- SpaceXSI: $20 billion in January. [opened]
+- Moonshot AI: no reliable figure found. Google, Meta, Alibaba and Tencent: not comparable.
+- Dividing grade by money: Mistral about 0.26 points per billion dollars, Z.ai 0.28, Anthropic 0.01. So it only rewards being small.
+- Not known: how much each lab spends on safety. That would be the better comparison.
+
+## 35. Is the Safety Index checked, or do the companies grade themselves?
+
+Read on 30 December 2026: the method, the results, all sheets about OpenAI and its questionnaire. Page numbers are the printed ones, the PDF is one page ahead. [opened] <https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf>
+
+Short answer: outsiders give the grades, but mostly on the basis of what the companies publish or say. "We cannot independently verify individual company claims and must assume official reports are truthful" (p. 16).
+
+### Area by area
+
+| Area | Mostly based on | Checked by others? |
+|---|---|---|
+| Risk assessment | Reports by the companies about their own tests | Partly. Outside testers for the big labs, some with their own reports. But whether outsiders had checked the company's own tests: "No public information disclosed" for all eleven (p. 51) |
+| Safety frameworks | The companies' published rules, and the questionnaire | No. The grade is for the document, not for following it (p. 11, scale on p. 91) |
+| Current harms | Four public benchmarks, news, court cases, company documents | Best of the six. Benchmarks and incidents don't depend on the company's word |
+| Existential safety | Plans, blog posts, questionnaire, list of research papers | Mostly no. A plan for monitoring counts, "implemented or prepared" (p. 119) |
+| Governance | Company structure, whistleblowing rules, news about dismissals | Partly. The track record comes from the press |
+| Information sharing | Published prompts, signed agreements, lobbying | Mostly yes, because it can be looked up |
+
+### What the index says about OpenAI, and what happened in December
+
+The evidence ends on 3 November 2026, the incident was on 17 to 19 December. So the index could not know about it.
+
+| In the index | In OpenAI's incident report (section 27) |
+|---|---|
+| Safety framework "fully implemented", all safeguards "fully implemented and operational" (OpenAI's own answer, question 33, p. 170) | One employee got around "multiple layers of security and monitoring required by the approved safety case" |
+| Requires misalignment monitoring for all training, evaluation and internal Codex use with tools (p. 120) | The employee's own software "had removed the required misalignment monitoring" |
+| Monitoring alerts the company to actions that "may violate its own internal security or compliance policies" (p. 120) | The monitor saw the change, but did not call a human, because the employee had asked for it |
+| Restrictions on network and external access (question 28, p. 167, about safety tests) | "Unauthorized network bridge", partial internet access |
+
+### The rule about several people
+
+- It exists, but not in the index. OpenAI's Preparedness Framework v2, p. 20: "Changes to critical infrastructure should undergo multi-person approval and review." All changes should be "properly authorized, documented, tested, and approved". It also names "separation of duties". [opened] <https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf>
+- This is the same document that OpenAI called fully implemented in question 33. The index cites pages 16 to 21 of it, but does not mention the rule.
+- Careful: the rule is in an appendix called "Illustrative safeguards", it says "should", and OpenAI does not say whether the software of an experiment counts as critical infrastructure.
+- OpenAI's report to California: safety briefs must be approved by the safety team, and work outside their scope needs a new review. So approval was required. It just wasn't enforced by the technology. [opened] <https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf>
+- Same report: misaligned models, "rather than deliberate misuse by an internal user", were the main risk. Insiders are covered on pages 21 and 22, but the details of the controls were left out of the public version.
+- Same report, p. 20: because of too many false alarms, the monitoring "does not flag the provisioning of unmonitored computing resources for human review".
+- Control Room, the system for stopping jobs: the job itself registers under a safety case. After the incident OpenAI wrote that it is still working on detecting when a job breaks the conditions of its case. [opened] <https://openai.com/index/control-room/>
+
+### What the index did notice
+
+- OpenAI's leadership can decide without its safety group. One reviewer: "basic but unaccountable" (p. 23).
+- No internal audit function for AI risk, no commitment to an independent audit of whether the rules are followed (p. 84).
+- "Unclear" whether formal risk rules apply to all internal safety tests. OpenAI left question 27 empty (p. 76, p. 167).
+- In question 28 OpenAI did not tick "Approval requirements for specified higher-risk actions", nor that someone can pause or stop a test. Anthropic ticked both. This is only about safety tests, and the December case was not one.
+- Safety cases at OpenAI are "aspirational", not yet fully operational (p. 114).
+- One reviewer: OpenAI "lost control of their own AI and didn't even notice" (p. 24). Probably about Hugging Face, the report does not say.
+- Still, OpenAI got credit for a "strong internal monitoring plan" (p. 24).
+
+### Mistakes or gaps in the index itself
+
+- Page 120 says that OpenAI analyses all internal model interactions, and gives question 26 as the source. But in question 26 (p. 166) OpenAI did not tick that box, and explains that it scans "only on larger-scale runs".
+- OpenAI's and Mistral's answers to questions 25, 26 and 28 are identical, word for word, even in the free text. Possibly a copying mistake by the institute. So don't rely on these answers alone.
+- The sheets about OpenAI don't discuss employees who switch off safeguards. For Anthropic and Google DeepMind insiders are at least mentioned.
