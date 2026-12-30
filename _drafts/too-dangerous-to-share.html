@@ -1,0 +1,378 @@
+---
+layout: post
+title: "Too Dangerous to Share? A Short History of AI Warnings"
+description: "Sam Altman and Dario Amodei have warned about AI for years. What did they say, did it come true, and who benefits if open models are restricted?"
+tags: [AI]
+---
+<style>
+.ai-tl { list-style: none; margin: 1.5em 0; padding: 0 0 0 1.4em; border-left: 2px solid #e1e4e8; }
+.ai-tl li { position: relative; margin: 0 0 1.3em; }
+.ai-tl li::before { content: ""; position: absolute; left: calc(-1.4em - 7px); top: 0.45em; width: 12px; height: 12px; border-radius: 50%; background: #666; box-shadow: 0 0 0 2px #fff; }
+.ai-tl .altman::before { background: #257de0; }
+.ai-tl .amodei::before { background: #f47230; }
+.ai-tl .when { display: block; color: #666; font-size: 0.85em; }
+.ai-tl .fate { display: block; font-size: 0.9em; }
+.ai-key span { white-space: nowrap; margin-right: 1.2em; font-size: 0.9em; }
+.ai-key i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 0.4em; }
+.ai-scroll { overflow-x: auto; margin: 1.5em 0; }
+.ai-scroll table { table-layout: auto; width: 100%; font-size: 0.9em; border-collapse: collapse; }
+.ai-scroll th, .ai-scroll td { text-align: left; vertical-align: top; padding: 0.6em 0.8em 0.6em 0; border: 0; border-bottom: 1px solid #e1e4e8; line-height: 1.45; white-space: normal; }
+.ai-map { margin: 1.5em 0; }
+.ai-map button { font: inherit; font-size: 0.85em; color: #222; background: #fff; border: 1px solid #c8ccd1; border-radius: 4px; padding: 0.3em 0.8em; margin: 0 0.4em 0.4em 0; cursor: pointer; }
+.ai-map button[aria-pressed="true"] { background: #222; border-color: #222; color: #fff; }
+.ai-map .key { font-size: 0.85em; margin: 0.6em 0; }
+.ai-map .key span { white-space: nowrap; margin-right: 1.2em; }
+.ai-map .key svg { width: 14px; height: 14px; vertical-align: -2px; margin-right: 0.3em; }
+.ai-map .plot { overflow-x: auto; }
+.ai-map .plot svg { display: block; width: 100%; min-width: 700px; height: auto; }
+.ai-map text { font-size: 12px; fill: #222; stroke: #fff; stroke-width: 4px; paint-order: stroke; stroke-linejoin: round; }
+.ai-map .head { font-weight: 600; }
+.ai-map .tie { stroke: #b4b9bf; stroke-width: 1.5; fill: none; }
+.ai-map .person { cursor: pointer; transition: transform 0.5s; }
+.ai-map .person:focus { outline: none; }
+.ai-map .person:focus-visible text { text-decoration: underline; }
+.ai-map .busy .person { opacity: 0.2; }
+.ai-map .busy .tie { opacity: 0.15; }
+.ai-map .busy .person.on { opacity: 1; }
+.ai-map .busy .tie.on { opacity: 1; stroke: #444; }
+.ai-map .grouped .tie { opacity: 0; }
+.ai-map .grouped .tie.on { opacity: 1; }
+.ai-map .info { min-height: 6.5em; font-size: 0.9em; line-height: 1.45; border-top: 1px solid #e1e4e8; padding-top: 0.6em; }
+.ai-map .result { font-size: 0.9em; }
+#ai-people summary { cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .ai-map .person { transition: none; } }
+</style>
+<p>I recently followed an online discussion about whether powerful AI models should be restricted. After a few comments it sounded eerily like the American debate about guns. One side asked why anyone would refuse to act. The other replied that laws don't stop attackers, who break them anyway, and only leave innocent people defenceless.</p>
+<p>That made me wonder how we got to a point where language models are discussed as if they were only weapons. Two people have shaped this story more than most: Sam Altman of OpenAI and Dario Amodei of Anthropic. So I looked up what they said, when they said it, and what happened next.</p>
+
+<h2 id="the-warnings">The warnings</h2>
+<p class="ai-key"><span><i style="background:#257de0"></i>Altman / OpenAI</span><span><i style="background:#f47230"></i>Amodei / Anthropic</span><span><i style="background:#666"></i>Both</span></p>
+<ol class="ai-tl">
+<li class="altman"><span class="when">February 2015, Altman</span>Superhuman machine intelligence is <a href="https://blog.samaltman.com/machine-intelligence-part-1">"probably the greatest threat to the continued existence of humanity"</a>.<span class="fate"><strong>No deadline.</strong> He co-founded OpenAI the same year.</span></li>
+<li class="altman"><span class="when">February 2019, OpenAI, with Amodei among the authors</span>GPT-2 is held back <a href="https://openai.com/index/better-language-models/">"due to our concerns about malicious applications of the technology"</a>.<span class="fate"><strong>Did not materialise,</strong> by OpenAI's own account. Nine months later it was released in full, with <a href="https://openai.com/index/gpt-2-1-5b-release/">"no strong evidence of misuse so far"</a>.</span></li>
+<li class="altman"><span class="when">May 2023, Altman</span>Asks the US Senate for <a href="https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm">"a new agency that licenses any effort above a certain scale of capabilities"</a>. In the same hearing: "We don't want to slow down open-source efforts. We still need them to comply with things."<span class="fate"><strong>A demand, not a prediction.</strong></span></li>
+<li><span class="when">May 2023, both</span>Sign a statement, along with many researchers, that <a href="https://safe.ai/work/statement-on-ai-extinction-risk">"mitigating the risk of extinction from AI should be a global priority"</a>.<span class="fate"><strong>No deadline.</strong></span></li>
+<li class="amodei"><span class="when">July 2023, Amodei</span>Sees a <a href="https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm">"substantial risk"</a> that within 2 to 3 years AI will enable "many more actors to carry out large-scale biological attacks".<span class="fate"><strong>Cannot be measured.</strong> The window closed in July 2026.</span></li>
+<li class="amodei"><span class="when">March 2025, Amodei</span>In <a href="https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic">"three to six months"</a> AI will be writing "90 percent of the code", and in twelve months perhaps "essentially all" of it.<span class="fate"><strong>Not by the deadline</strong> across the industry. Amodei says it <a href="https://www.dwarkesh.com/p/dario-amodei-2">came true at Anthropic</a>.</span></li>
+<li class="amodei"><span class="when">May 2025, Amodei</span>AI <a href="https://darioamodei.com/essay/the-adolescence-of-technology">"could displace half of all entry-level white collar jobs in the next 1–5 years"</a>, as he later summed it up.<span class="fate"><strong>Too early.</strong> The window runs until 2030.</span></li>
+<li class="altman"><span class="when">July 2025, Altman</span>Warns banks of a <a href="https://www.wsls.com/business/2025/07/22/openais-sam-altman-warns-of-ai-voice-fraud-crisis-in-banking/">"significant impending fraud crisis"</a> caused by AI voice cloning.<span class="fate"><strong>Partly.</strong></span></li>
+<li class="amodei"><span class="when">April 2026, Anthropic</span>Its Mythos model is so good at hacking that there are no plans to make it <a href="https://www.anthropic.com/glasswing">"generally available"</a>. Altman calls this <a href="https://techcrunch.com/2026/04/21/sam-altman-throws-shade-at-anthropics-cyber-model-mythos-fear-based-marketing/">"incredible marketing"</a>: "We have built a bomb, we are about to drop it on your head. We will sell you a bomb shelter for $100 million."<span class="fate"><strong>Two months later</strong> a Mythos-class model was on sale, <a href="https://www.anthropic.com/news/claude-fable-5-mythos-5">"made safe for general use"</a>.</span></li>
+<li class="altman"><span class="when">May 2026, Altman</span>On entry-level jobs: <a href="https://www.insurancejournal.com/news/national/2026/05/27/871448.htm">"I'm delighted to be wrong about this"</a>.<span class="fate"><strong>Walked back.</strong></span></li>
+<li class="amodei"><span class="when">September 2026, Amodei</span>Worries that in 6 to 12 months a swarm of agents <a href="https://darioamodei.com/post/we-must-pace-the-frontier">"could be capable of taking over the entire internet"</a>.<span class="fate"><strong>Still open.</strong> Check again in September 2027.</span></li>
+<li class="altman"><span class="when">December 2026, Altman</span>Models are <a href="https://www.adn.com/nation-world/2026/12/24/sam-altman-warns-ai-has-reached-a-turning-point-and-urges-stronger-federal-oversight/">"now smarter than people in some important ways"</a>. Wants a federal agency for "the handful of companies" at the top.<span class="fate"><strong>A demand, not a prediction.</strong></span></li>
+</ol>
+
+<h2 id="did-it-come-true">Did it come true?</h2>
+<div class="ai-scroll">
+<table>
+<thead><tr><th>Warning</th><th>Verdict</th><th>What the data says so far</th></tr></thead>
+<tbody>
+<tr><td><strong>Jobs</strong></td><td>Too early, with real warning signs</td><td>US unemployment was <a href="https://foxbusiness.com/economy/us-jobs-report-november-2026">4.0% in November 2026</a>. Stanford finds <a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf">no economy-wide job displacement</a>, but employment of 22 to 25 year olds in AI-exposed jobs is 19% below where it would be had it kept pace with less exposed jobs. In Switzerland, unemployment in highly exposed occupations rose <a href="https://docs.iza.org/dp19192.pdf">44% more</a> than in barely exposed ones, according to a preliminary paper from ETH and the University of Zurich.</td></tr>
+<tr><td><strong>Code</strong></td><td>Right direction, wrong deadline</td><td>Companies surveyed by Atlassian reported that AI wrote <a href="https://www.atlassian.com/ai-sdlc-index">49% of their code in April 2026 and 70% in October</a>. The numbers are self-reported.</td></tr>
+<tr><td><strong>Cyberattacks</strong></td><td>Partly</td><td>Google reported attackers automating the search for and use of vulnerabilities <a href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold">"without a human in the loop for the first time"</a>. Britain's cyber agency says <a href="https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf">none of the AI use it observed</a> enabled a new class of attack.</td></tr>
+<tr><td><strong>Bioweapons</strong></td><td>Cannot be measured</td><td>In a <a href="https://arxiv.org/abs/2602.16703">lab trial with 153 novices</a>, AI made no significant difference. On paper it did: novices were far more likely to <a href="https://aisi.gov.uk/frontier-ai-trends-report">write a feasible protocol</a>.</td></tr>
+<tr><td><strong>Fraud</strong></td><td>Partly</td><td>The FBI counted <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">$893 million in AI-related losses in 2025</a>, about 4% of all reported losses.</td></tr>
+</tbody>
+</table>
+</div>
+<p>The pattern I see: the warnings are rarely pure invention. But the one with the shortest deadline missed it across the industry, and the most frightening one can't be checked at all.</p>
+
+<h2 id="not-the-first-time">Not the first time</h2>
+<p>Warnings like these are older than any AI company. In 1960 the mathematician Norbert Wiener wrote in Science that machines could become <a href="https://www.cs.umd.edu/users/gasarch/BLOGPAPERS/moral.pdf">"both effective and dangerous"</a>, because people might be too slow to stop them. In 1965 I. J. Good, who had worked with Alan Turing, described a machine smarter than us as <a href="https://en.wikipedia.org/wiki/I._J._Good">"the last invention that man need ever make, provided that the machine is docile enough to tell us how to keep it under control"</a>.</p>
+<p>The fear for jobs is just as old. In 1964 a group of professors and activists wrote to President Johnson that computers bring "almost unlimited productive capacity which requires <a href="https://www.marxists.org/history/etol/newspape/isr/vol25/no03/adhoc.html">progressively less human labor</a>". Two years later US unemployment was <a href="https://fred.stlouisfed.org/series/UNRATE">below 4%</a>. Herbert Simon, a founder of the field, expected machines to do <a href="https://en.wikipedia.org/wiki/Herbert_A._Simon">"any work a man can do"</a> within twenty years. That was in 1965.</p>
+<p>And before China, the rival was Japan. When Tokyo announced its "fifth generation" of thinking computers in the 1980s, the Pentagon <a href="https://www.csmonitor.com/1984/1226/122625.html">put in $600 million to join the race</a>. One of the loudest American voices, Edward Feigenbaum, had also <a href="https://en.wikipedia.org/wiki/Edward_Feigenbaum">co-founded two AI companies</a>. The Japanese project ended as a <a href="https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems">commercial failure</a>.</p>
+<p>This doesn't prove today's warnings wrong. The machines are far better now. But deadlines have always been the weakest part, and a rival who must not win has always been good for funding.</p>
+
+<h2 id="who-benefits">Who benefits?</h2>
+<p>My suspicion is that safety has become a convenient argument against the strongest competitor of both companies: open models that anyone can download and run. Yann LeCun says it more bluntly. Calling open models too dangerous <a href="https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/">"is regulatory capture that would have a terrible effect if it's followed by acts of Congress"</a>.</p>
+<p><strong>What supports this.</strong> In 2023 Amodei told the US Senate that the scaling of open models was <a href="https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm">"going down a very dangerous path"</a>. In 2025, OpenAI warned the US government about the <a href="https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf">"significant risk in building on top of DeepSeek models"</a> in critical infrastructure, and asked for protection from state AI laws in the same document. In July 2026 the New York Times reported, citing five anonymous sources, that both companies had <a href="https://groundtruth.day/news/lobbying-filings-show-anthropic-named-distillation-openais-did-not.html">privately pushed for limits on Chinese open models</a>. Since December 2026 Anthropic's newest model blocks customers from research on training language models, while its <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">"internal research models do not have these limits"</a>.</p>
+<p><strong>What speaks against it.</strong> The rules both companies support in public target the largest developers, including themselves. Anthropic backed a revenue threshold of $500 million in California's AI law and calls it <a href="https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership">an exemption for smaller companies</a>. That is generous wording, since smaller developers of very large models still have <a href="https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/">some duties</a>. OpenAI has released <a href="https://openai.com/index/introducing-gpt-oss/">open models of its own</a> and signed an <a href="https://www.microsoft.com/en-us/corporate-responsibility/topics/open-weight/">industry letter defending them</a>, which Anthropic did not. Amodei writes that Anthropic <a href="https://www.anthropic.com/news/position-open-weights-models">"has never advocated for a ban on open-weights models"</a>, and that a ban would protect US companies from competition, "but that has never been my goal".</p>
+<p>The critics have interests too. LeCun runs a startup that bets against today's language models. And the risk is not made up: the UK's AI Security Institute found that an open model from China <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">matched Anthropic's Mythos 5</a> in its new hacking tests and refused none of the tasks. Once such a model is out, nobody can take it back.</p>
+<p>Openness can be a weapon too, because it is hard to sell what someone else gives away. OpenAI complained in 2025 that DeepSeek was <a href="https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf">"state-subsidized, state-controlled, and freely available"</a>. A few months later it gave away models of its own, to expand <a href="https://openai.com/index/introducing-gpt-oss/">"democratic AI rails"</a>. Chinese control is a fair concern. Still, it looks to me as if openness is good as long as it is your own. Meta fits this only halfway. It keeps its best model for itself, but Zuckerberg also said that banning Chinese models would not be <a href="https://english.aawsat.com/technology/5301147-metas-zuckerberg-warns-against-curbs-chinese-ai-models">"an effective solution"</a>.</p>
+<p>So the incentive is plain, but the motive is not proven. As far as I could find, no US law restricts open models today.</p>
+
+<h2 id="are-models-guns">Are models guns?</h2>
+<p>"If guns are outlawed, only outlaws will have guns" translates easily into AI, and there is a real case behind it. In July 2026, OpenAI's test agents broke out of their sandbox and into Hugging Face. When Hugging Face tried to investigate, the commercial models refused to help because the evidence looked like an attack. It used <a href="https://huggingface.co/blog/security-incident-july-2026">an open Chinese model</a> instead.</p>
+<p>The <a href="https://techpolicy.press/us-governments-ai-risk-review-should-apply-to-open-weight-models">counterargument</a> is just as familiar: many countries restrict guns, and it works, even though criminals ignore laws.</p>
+<p>Politicians have heard an even bigger comparison. In 2023 Yoshua Bengio quoted Geoffrey Hinton in the US Senate: <a href="https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm">"If nuclear bombs were software, would you allow open source of nuclear bombs?"</a></p>
+<p>I think the gun comparison fails for both sides. A gun is an object, while a model is a file that can be copied endlessly. That makes a ban harder to enforce, and a mistake impossible to undo. More importantly, a gun is built to do one thing. A language model writes code, translates, tutors, and yes, also helps attackers. Encryption seems closer to me. In the 1990s the US also <a href="https://www.eff.org/cases/bernstein-v-us-dept-justice">treated it as a weapon</a>, and today every online shop depends on it.</p>
+<p>Fei-Fei Li suggests a third way and calls the choice between fully open and fully closed <a href="https://techcrunch.com/2026/08/12/as-ai-safety-concerns-mount-three-pioneers-make-the-case-for-staying-open/">a dangerous dichotomy</a>. In nuclear physics, papers are published openly, uranium is regulated, and laboratory work sits somewhere in between.</p>
+
+<h2 id="what-others-say">What other researchers say</h2>
+<ul>
+<li><strong>Yann LeCun</strong> has "zero concerns" about extinction. In January 2025 he predicted that <a href="https://techcrunch.com/2025/01/23/metas-yann-lecun-predicts-a-new-ai-architectures-paradigm-within-5-years-and-decade-of-robotics">within five years</a> nobody in their right mind would still build AI around today's language models. That one runs until 2030.</li>
+<li><strong>Andrew Ng</strong> calls the extinction warnings <a href="https://thenextweb.com/news/andrew-ng-extinction-science-fiction">"much more science fiction than science"</a>.</li>
+<li><strong>Geoffrey Hinton</strong> sees a <a href="https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/">10 to 20% chance of extinction within 30 years</a>. He opposed open models, but thinks <a href="https://techcrunch.com/2026/08/12/as-ai-safety-concerns-mount-three-pioneers-make-the-case-for-staying-open/">"that battle's been lost"</a>.</li>
+<li><strong>Yoshua Bengio</strong> says we are <a href="https://www.koreatimes.co.kr/world/20260917/were-losing-control-says-ai-pioneer-yoshua-bengio">"losing control"</a> and wants guardrails similar to nuclear arms controls.</li>
+<li><strong>Arvind Narayanan and Sayash Kapoor</strong> take the middle ground. Keeping models locked up buys <a href="https://knightcolumbia.org/research/do-ai-risks-require-extraordinary-government-intervention">a few months at most</a>, so the money is better spent on defence.</li>
+<li><strong>2,778 AI researchers</strong> were <a href="https://arxiv.org/abs/2401.02843">surveyed in 2023</a>. They gave a 50% chance that machines outperform humans at every task by 2047, and between 38% and 51% of them saw at least a 10% chance of an outcome as bad as extinction.</li>
+</ul>
+<p>Nobody has a clean record here. In 2016 Hinton said we should stop training radiologists. The US now has <a href="https://fortune.com/article/godfather-of-ai-geoffrey-hinton-radiologists-job-replacement-tech-future-of-work">about 10% more of them</a>. In October 2025 Andrej Karpathy thought AI agents needed another decade to work. <a href="https://80000hours.org/podcast/episodes/2026-agi-timelines/">Two months later</a> he had never felt "this much behind as a programmer".</p>
+
+<h2 id="voices-from-europe">Voices from Europe</h2>
+<p>Most of these names work in North America. In Europe the tone is different, and I found the arguments there more interesting than the usual yes or no. Translations are mine.</p>
+<ul>
+<li><strong>Arthur Mensch</strong>, head of the French AI company Mistral, calls the American safety debate <a href="https://www.cnbc.com/video/2026/09/29/mistral-ceo-u-s-ai-safety-debate-has-covered-up-competitorsa-anegligencea.html">a cover for the "negligence"</a> of competitors. Mistral sells open models, also to <a href="https://www.armyrecognition.com/news/army-news/2026/france-deploys-mistral-ai-across-military-to-accelerate-operational-decision-making">the French army</a>, so there is an interest here too.</li>
+<li><strong>Clément Delangue</strong>, co-founder of Hugging Face, told the UN Security Council that <a href="https://thenextweb.com/news/clement-delangue-un-security-council-open-source-ai">"the biggest risk is not powerful AI, it's asymmetry of powerful AI"</a>. Hugging Face is being <a href="https://www.polytechnique.edu/en/news/hugging-face-joins-nvidia-two-x2003s-heart-open-ai-boom">bought by Nvidia</a>, which is a bit of an asymmetry itself. Co-founder Thomas Wolf doubts the hype from the other end: today's models are <a href="https://fortune.com/2025/06/20/hugging-face-thomas-wolf-ai-yes-men-on-servers-no-scientific-breakthroughs/">"yes-men on servers"</a>.</li>
+<li><strong>Jürgen Schmidhuber</strong>, a pioneer of neural networks, thinks many who warn in public <a href="https://restofworld.org/2025/juergen-schmidhuber-ai-saudi-arabia-tech/">"are just looking for publicity"</a>. Computing gets ten times cheaper every five years, so neither a ban nor a monopoly would last.</li>
+<li><strong>Andreas Krause</strong>, head of the ETH AI Center, said in 2023 that a freeze can't be enforced and might go on in secret. Open research would then become <a href="https://ethz.ch/en/news-and-events/eth-news/news/2023/03/interview-ilic-krause-ai-development-freeze.html">"inaccessible and intransparent"</a>.</li>
+<li><strong>Kristian Kersting</strong> of TU Darmstadt takes the dangers seriously. But when a handful of companies define what is dangerous and ask for an exemption from antitrust law, that is <a href="https://www.sn.at/wirtschaft/welt/europa-beurteilt-us-warnungen-vor-ki-apokalypse-skeptisch-art-674022">"self-service with a safety label"</a>.</li>
+<li><strong>Katharina Zweig</strong>, professor in Kaiserslautern, worries less about extinction than about people <a href="https://www.cicero.de/kultur/uber-kurz-oder-lang-kommt-die-katastrophe">handing over control to unreliable systems</a>.</li>
+<li><strong>Luciano Floridi</strong>, an Italian philosopher at Yale and Bologna: <a href="https://www.rivista.ai/2026/10/03/floridi-il-vero-rischio-dellai-non-e-lapocalisse-e-chi-la-controlla/">"The oligopoly is already here. Superintelligence is not."</a></li>
+<li><strong>Two developers</strong> whose code runs almost everywhere disagree with each other. Daniel Stenberg, who wrote curl, calls the hype about Mythos <a href="https://daniel.haxx.se/blog/2026/05/11/">"primarily marketing"</a>, although AI tools helped fix hundreds of bugs in it. Salvatore Sanfilippo, who wrote Redis, thinks AI may soon be very dangerous. But the first serious accident will probably happen <a href="http://antirez.com/news/172">inside the labs</a>, and open models are the mildest risk.</li>
+<li><strong>Florian Tramèr</strong> and colleagues at ETH dampen the enthusiasm for openness. Even with a fully open model, <a href="https://syssec.ethz.ch/publications/2026-10-29-transparent_llms/">users can't verify</a> that it was really trained on the published data.</li>
+</ul>
+<p>Europe isn't neutral either. The head of the German AI association says that Europe <a href="https://www.sn.at/wirtschaft/welt/europa-beurteilt-us-warnungen-vor-ki-apokalypse-skeptisch-art-674022">first has to catch up</a>. Whoever is behind rarely asks for a speed limit.</p>
+
+<h2 id="why-nobody-stops">Why does nobody stop?</h2>
+<p>If the labs are this afraid, why do they go on? Michael Wooldridge of Oxford calls it a classic prisoner's dilemma. Each company continues <a href="https://www.resultsense.com/insights/2026-10-30-wooldridge-ai-race-prisoners-dilemma-nhs-data/">"because they think if we back down and we don't pursue it, somebody else will"</a>. I like this explanation because it needs no bad intentions.</p>
+<p>In September 2026 even the US stock market regulator asked. Anthropic was preparing to go public, and Amodei had just called for "pacing the frontier". What would <a href="https://www.sec.gov/Archives/edgar/data/2130357/000000000026009127/filename1.pdf">slowing down</a> mean for the business? Anthropic answered that this was a call to the whole industry and <a href="https://www.sec.gov/Archives/edgar/data/2130357/000213035726000010/filename1.htm">"does not describe our own model development or release timelines"</a>. A month later it added that it is <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026067170/filename1.htm">"also separately reviewing"</a> those. It sounds like the same dilemma, only written by lawyers.</p>
+<p>Now a court may have to answer. In December four US states <a href="https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf">sued OpenAI, Anthropic, Google, Meta and others</a>. They want new high-risk models stopped until independent experts find them reasonably safe. Former employees gave statements under oath. One from OpenAI says that safety researchers are <a href="https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.13.pdf">"often tasked with retroactively justifying launch decisions"</a>. One from Anthropic says that a security rule was weakened <a href="https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.14.pdf">about eight days before a release</a>. Anthropic had called that change "a minor revision". This is one side of the story, and no court has decided anything yet.</p>
+<p>Other game theorists think there is a way out. One <a href="http://www.theramseylab.org/papers/2027-ai-race.pdf">recent model</a> of two competing states finds that a mutual pause can be stable, meaning that neither side gains by breaking it alone. For that, both must be afraid enough of losing control. In some versions of the game they also have to trust each other not to cheat. Some of the authors work for an institute that campaigns for such a pause. An <a href="https://ar5iv.labs.arxiv.org/html/1907.12393">older model</a> warns that rules imposed without knowing which game is being played may not work as intended.</p>
+<p>We shouldn't leave the decision to the machines. In a simulation at King's College London, language models threatened nuclear strikes in <a href="https://www.kcl.ac.uk/news/artificial-intelligence-under-nuclear-pressure-first-large-scale-kings-study-reveals-how-ai-models-reason-and-escalate-under-crisis">95% of the crises</a>.</p>
+<p>Economists have a race of their own. In Denmark, two years after ChatGPT, any effect on earnings or hours was <a href="https://www.rfberlin.com/network-paper/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/">smaller than 2%</a>. But a <a href="https://arxiv.org/abs/2603.20617">theoretical paper</a> describes a trap: every company that automates acts rationally, and together they lay off their own customers.</p>
+
+<h2 id="what-drives-them">What drives them?</h2>
+<p>Nobody can read minds. An investigative journalist would compare what people say in public with what they write in private, what they give up, and what they earn if they are right. This is my attempt. The last column is my reading, not a fact.</p>
+<div class="ai-scroll">
+<table>
+<thead><tr><th>Who</th><th>What they stand to gain</th><th>What their actions suggest</th></tr></thead>
+<tbody>
+<tr><td><strong>Sam Altman</strong></td><td>Influence more than salary. Says he has <a href="https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted">no equity in OpenAI</a>, apart from an indirect share through a fund.</td><td>The worry is older than OpenAI, the policy is flexible. The New Yorker reports that he welcomed regulation in public and lobbied against it in private. In 2022 he proposed releasing an open model because that <a href="https://simonwillison.net/2026/Jul/20/sam-altman/">"makes it harder for new efforts to get funded"</a>.</td></tr>
+<tr><td><strong>Dario Amodei</strong></td><td>A stake worth <a href="https://www.cbsnews.com/news/anthropic-ipo-founders-net-worth/">about $20 billion</a> at the IPO price. The founders have pledged to <a href="https://fortune.com/2026/11/19/anthropic-ipo-millionaire-employees-billionaire-early-hires-wealth-concentration-warning-dario-amodei/">give away 80%</a>.</td><td>Seems to believe it. A <a href="https://bankwatch.ca/2026/03/05/the-full-leaked-memo-amodei/">leaked memo to staff</a> sounds like the public essays, only ruder. But a former safety employee says Anthropic is <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">"fundamentally trying to win"</a> because it thinks it will handle AI better.</td></tr>
+<tr><td><strong>Demis Hassabis</strong></td><td>Google sells its own closed models and owns <a href="https://fortune.com/2026/11/19/anthropic-ipo-amazon-google-stake-windfall-nonvoting/">about 13% of Anthropic</a>.</td><td>Wants a <a href="https://techcrunch.com/2026/07/14/deepmind-ceo-calls-for-an-independent-standards-body-to-regulate-frontier-ai/">standards body</a> with open-source representatives in it, paid for by the labs. Sounds moderate, and would suit Google.</td></tr>
+<tr><td><strong>Mark Zuckerberg</strong></td><td>Meta earns from advertising: <a href="https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/">"selling access to AI models isn't our business model"</a>.</td><td>Openness as a strategy. Called open source the path forward in 2024, then launched a flagship model that is <a href="https://www.deeplearning.ai/the-batch/with-muse-spark-meta-pivots-away-from-its-open-weights-llama-strategy">closed</a> in 2026. Has since released <a href="https://research.meta.ai/blog/muse-spark-open">one to download</a>, under Meta's own licence, but sells its <a href="https://research.meta.ai/blog/muse-wonder">"most capable"</a> one only as a service.</td></tr>
+<tr><td><strong>Jensen Huang</strong></td><td>Nvidia sells chips to everyone who trains a model.</td><td>The more models, the better. Nvidia is spending <a href="https://www.wired.com/story/nvidia-investing-26-billion-open-source-models/">$26 billion</a> on open ones.</td></tr>
+<tr><td><strong>Elon Musk</strong></td><td>Runs a competitor, xAI.</td><td>Worry and rivalry are hard to separate. Called for a <a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/">pause in AI training</a> in 2023 and founded xAI the same year. Still backed <a href="https://www.foxbusiness.com/business-leaders/elon-musk-endorses-california-ai-regulation-bill-tough-call">a strict Californian AI bill</a> in 2024.</td></tr>
+<tr><td><strong>Yann LeCun</strong></td><td>Raised <a href="https://www.siliconrepublic.com/start-ups/yann-lecun-ai-start-up-ami-raises-seed-funding-world-model">about $1 billion</a> for an alternative to language models.</td><td>Has defended openness for years, long before the startup. Would still profit if language models hit a wall.</td></tr>
+<tr><td><strong>Geoffrey Hinton</strong></td><td>Little. Left Google in 2023 to <a href="https://en.wikipedia.org/wiki/Geoffrey_Hinton">speak freely about the risks</a>.</td><td>Believes it. That doesn't make the predictions right.</td></tr>
+<tr><td><strong>Yoshua Bengio</strong></td><td>Runs a nonprofit that is getting <a href="https://lawzero.org/en">up to $300 million</a> from Canada and Germany for AI safety.</td><td>Believes it too. But the funding also depends on others believing it.</td></tr>
+</tbody>
+</table>
+</div>
+<p>I found no leaked document in which OpenAI or Anthropic calls safety a pretext. What insiders describe is less convenient for both sides of the debate: people who are afraid of this technology and want to win with it anyway.</p>
+<p>The large tech companies have a conflict of their own. Anthropic's <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm">stock market prospectus</a> describes Amazon, Google and Microsoft as "our investors, customers, distribution partners, and competitors". They can rent out computers for any model, so cheap open models suit them. Anthropic lives from selling access to its own, and the same prospectus warns that open models "could exert pricing pressure on our offerings". Perhaps that is one reason why all three signed the letter defending open models, and Anthropic didn't. Then again, they also own large stakes in the labs, so they are covered either way.</p>
+
+<h2 id="who-is-connected">Who is connected to whom?</h2>
+<p>Do opinions follow friendships, jobs, countries or money? I sorted 35 people into three camps by what they have said in public, and drew the ties I could document: worked together, wrote together, invested. Tap a name to see the details.</p>
+<div class="ai-map" id="ai-map" hidden>
+<div class="views"></div>
+<p class="key"><span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="#6a4ce2"/></svg>Warns of catastrophe</span><span><svg viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" fill="#f2a600"/></svg>Sees other dangers first</span><span><svg viewBox="0 0 14 14"><path d="M7 1L13 12H1Z" fill="#00b894"/></svg>Doubts or distrusts the warnings</span></p>
+<div class="plot"><svg viewBox="0 0 760 545" role="group" aria-label="Map of 35 people, their opinion on the AI warnings and their ties"></svg></div>
+<p class="result" aria-live="polite"></p>
+<div class="info" aria-live="polite"></div>
+</div>
+<details id="ai-people">
+<summary>All 35 people as a table, with sources</summary>
+<div class="ai-scroll">
+<table>
+<thead><tr><th>Who</th><th>Camp</th><th>Main job</th><th>Based in</th><th>Interest</th><th>In short</th></tr></thead>
+<tbody>
+<tr data-x="343" data-y="63"><td><strong>Sam Altman</strong><br>OpenAI</td><td>Warns</td><td>Business</td><td>North America</td><td>Sells closed models</td><td>Signed the <a href="https://safe.ai/work/statement-on-ai-extinction-risk">2023 statement</a> on the risk of extinction from AI.</td></tr>
+<tr data-x="640" data-y="79"><td><strong>Dario Amodei</strong><br>Anthropic</td><td>Warns</td><td>Business</td><td>North America</td><td>Sells closed models</td><td>Fears a swarm of agents <a href="https://darioamodei.com/post/we-must-pace-the-frontier">"capable of taking over the entire internet"</a>.</td></tr>
+<tr data-x="555" data-y="142"><td><strong>Demis Hassabis</strong><br>Google DeepMind, London</td><td>Warns</td><td>Business</td><td>Europe</td><td>Sells closed models</td><td>Signed the <a href="https://safe.ai/work/statement-on-ai-extinction-risk">2023 statement</a> on the risk of extinction from AI.</td></tr>
+<tr data-x="349" data-y="135"><td><strong>Elon Musk</strong><br>xAI and SpaceX</td><td>Warns</td><td>Business</td><td>North America</td><td>Sells closed models</td><td>Signed the <a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/">2023 call for a pause</a> in AI training.</td></tr>
+<tr data-x="642" data-y="190"><td><strong>Jaan Tallinn</strong><br>Skype co-founder and investor, Estonia</td><td>Warns</td><td>Business</td><td>Europe</td><td>Invests</td><td>Co-founded <a href="https://en.wikipedia.org/wiki/Jaan_Tallinn">two institutes</a> that study extinction risks.</td></tr>
+<tr data-x="446" data-y="187"><td><strong>Eric Schmidt</strong><br>Former Google CEO, drone maker</td><td>Warns</td><td>Business</td><td>North America</td><td>Invests</td><td>Co-wrote a paper that treats superintelligence <a href="https://arxiv.org/abs/2503.05628">like nuclear weapons</a>.</td></tr>
+<tr data-x="364" data-y="237"><td><strong>Geoffrey Hinton</strong><br>University of Toronto</td><td>Warns</td><td>Science</td><td>North America</td><td>No obvious stake</td><td>Sees a <a href="https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/">10 to 20% chance of extinction</a> within 30 years.</td></tr>
+<tr data-x="360" data-y="311"><td><strong>Yoshua Bengio</strong><br>LawZero, Montreal</td><td>Warns</td><td>Science</td><td>North America</td><td>Runs a safety group</td><td>Says we are <a href="https://www.koreatimes.co.kr/world/20260917/were-losing-control-says-ai-pioneer-yoshua-bengio">"losing control"</a>.</td></tr>
+<tr data-x="14" data-y="500"><td><strong>Stuart Russell</strong><br>UC Berkeley</td><td>Warns</td><td>Science</td><td>North America</td><td>Runs a safety group</td><td>Signed a call to <a href="https://en.wikipedia.org/wiki/Stuart_J._Russell">prohibit superintelligence</a> until it is proven safe.</td></tr>
+<tr data-x="653" data-y="259"><td><strong>Max Tegmark</strong><br>MIT, Future of Life Institute</td><td>Warns</td><td>Science</td><td>North America</td><td>Runs a safety group</td><td>Leads the institute behind the <a href="https://en.wikipedia.org/wiki/Future_of_Life_Institute">2023 call for a pause</a>.</td></tr>
+<tr data-x="14" data-y="398"><td><strong>Yi Zeng</strong><br>Chinese Academy of Sciences, Beijing</td><td>Warns</td><td>Science</td><td>Elsewhere</td><td>Runs a safety group</td><td>Signed the <a href="https://safe.ai/work/statement-on-ai-extinction-risk">2023 statement</a> on the risk of extinction from AI.</td></tr>
+<tr data-x="164" data-y="500"><td><strong>Connor Leahy</strong><br>ControlAI</td><td>Warns</td><td>Code and campaigns</td><td>North America</td><td>Runs a safety group</td><td>Warns of <a href="https://en.wikipedia.org/wiki/Connor_Leahy">human extinction</a> through superintelligence.</td></tr>
+<tr data-x="314" data-y="500"><td><strong>Salvatore Sanfilippo</strong><br>Creator of Redis, Italy</td><td>Warns</td><td>Code and campaigns</td><td>Europe</td><td>No obvious stake</td><td>Thinks AI may soon be very dangerous, but <a href="http://antirez.com/news/172">inside the labs</a>. Open models are the mildest risk.</td></tr>
+<tr data-x="37" data-y="69"><td><strong>Clément Delangue</strong><br>Hugging Face, French, New York</td><td>Other dangers first</td><td>Business</td><td>North America</td><td>Sells other AI or chips</td><td><a href="https://thenextweb.com/news/clement-delangue-un-security-council-open-source-ai">"The biggest risk is not powerful AI, it's asymmetry of powerful AI."</a></td></tr>
+<tr data-x="648" data-y="54"><td><strong>Fei-Fei Li</strong><br>AMD and Stanford</td><td>Other dangers first</td><td>Business</td><td>North America</td><td>Sells other AI or chips</td><td>Calls the choice between open and closed <a href="https://techcrunch.com/2026/08/12/as-ai-safety-concerns-mount-three-pioneers-make-the-case-for-staying-open/">a dangerous dichotomy</a>.</td></tr>
+<tr data-x="24" data-y="176"><td><strong>Arvind Narayanan</strong><br>Princeton</td><td>Other dangers first</td><td>Science</td><td>North America</td><td>No obvious stake</td><td>Locking models up <a href="https://knightcolumbia.org/research/do-ai-risks-require-extraordinary-government-intervention">buys months at most</a>. Spend the money on defence.</td></tr>
+<tr data-x="70" data-y="232"><td><strong>Sayash Kapoor</strong><br>STABL, from 2027 UC Berkeley</td><td>Other dangers first</td><td>Science</td><td>North America</td><td>No obvious stake</td><td>Locking models up <a href="https://knightcolumbia.org/research/do-ai-risks-require-extraordinary-government-intervention">buys months at most</a>. Spend the money on defence.</td></tr>
+<tr data-x="464" data-y="500"><td><strong>Daron Acemoglu</strong><br>Economist, MIT</td><td>Other dangers first</td><td>Science</td><td>North America</td><td>No obvious stake</td><td>Finds the <a href="https://www.project-syndicate.org/commentary/distorted-intelligence-training-byproduct-may-explain-ai-security-breaches-by-daron-acemoglu-2026-09">"breathless race"</a> itself irresponsible.</td></tr>
+<tr data-x="614" data-y="500"><td><strong>Luciano Floridi</strong><br>Philosopher, Yale and Bologna</td><td>Other dangers first</td><td>Science</td><td>North America</td><td>No obvious stake</td><td><a href="https://www.rivista.ai/2026/10/03/floridi-il-vero-rischio-dellai-non-e-lapocalisse-e-chi-la-controlla/">"The oligopoly is already here. Superintelligence is not."</a></td></tr>
+<tr data-x="14" data-y="526"><td><strong>Michael Wooldridge</strong><br>Oxford</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>A robot takeover is <a href="https://www.resultsense.com/insights/2026-10-30-wooldridge-ai-race-prisoners-dilemma-nhs-data/">"not in my top five"</a>. The race between companies is.</td></tr>
+<tr data-x="164" data-y="526"><td><strong>Katharina Zweig</strong><br>RPTU Kaiserslautern</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>Fears people <a href="https://www.cicero.de/kultur/uber-kurz-oder-lang-kommt-die-katastrophe">handing control to unreliable systems</a> more than extinction.</td></tr>
+<tr data-x="424" data-y="413"><td><strong>Kristian Kersting</strong><br>TU Darmstadt</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>Real dangers, but the US proposal is <a href="https://www.sn.at/wirtschaft/welt/europa-beurteilt-us-warnungen-vor-ki-apokalypse-skeptisch-art-674022">"self-service with a safety label"</a>.</td></tr>
+<tr data-x="121" data-y="332"><td><strong>Andreas Krause</strong><br>ETH Zurich, LatticeFlow</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>Sells other AI or chips</td><td>The danger is that development <a href="https://ethz.ch/en/news-and-events/eth-news/news/2023/03/interview-ilic-krause-ai-development-freeze.html">becomes "inaccessible and intransparent"</a>.</td></tr>
+<tr data-x="288" data-y="370"><td><strong>Bernhard Schölkopf</strong><br>Max Planck Institute, Tübingen</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>The worries may look exaggerated one day, <a href="https://www.kontextwochenzeitung.de/kultur/819/and-the-loser-is-11261.html">perhaps because we took them seriously</a>.</td></tr>
+<tr data-x="168" data-y="404"><td><strong>Nuria Oliver</strong><br>ELLIS Alicante</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>Manipulation and <a href="https://ellisalicante.org/2026/10/03/informacion.es/">power in a few companies</a> are underrated.</td></tr>
+<tr data-x="314" data-y="526"><td><strong>Laurence Devillers</strong><br>Sorbonne, Paris</td><td>Other dangers first</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>Calls it <a href="https://kassataya.com/lia-vous-fait-peur-cest-exactement-ce-que-les-geants-du-secteur-recherchent-mais-ce-nest-pas-une-fatalite/">"marketing of fear"</a>, but strategy and sincere worry can coexist.</td></tr>
+<tr data-x="257" data-y="188"><td><strong>Yann LeCun</strong><br>AMI Labs, Paris, and NYU</td><td>Doubts</td><td>Business</td><td>Europe</td><td>Sells other AI or chips</td><td>Has <a href="https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/">"zero concerns"</a> about extinction.</td></tr>
+<tr data-x="520" data-y="22"><td><strong>Andrew Ng</strong><br>AI Fund, DeepLearning.AI</td><td>Doubts</td><td>Business</td><td>North America</td><td>Sells other AI or chips</td><td><a href="https://thenextweb.com/news/andrew-ng-extinction-science-fiction">"Much more science fiction than science."</a></td></tr>
+<tr data-x="260" data-y="18"><td><strong>Jensen Huang</strong><br>Nvidia</td><td>Doubts</td><td>Business</td><td>North America</td><td>Sells other AI or chips</td><td>Sees a <a href="https://fortune.com/2026/09/21/jensen-huang-ai-leaders-doomsday-narratives/">"0% chance"</a> that the world ends by 2030.</td></tr>
+<tr data-x="305" data-y="159"><td><strong>Arthur Mensch</strong><br>Mistral, Paris</td><td>Doubts</td><td>Business</td><td>Europe</td><td>Sells other AI or chips</td><td>Calls the US safety debate <a href="https://www.cnbc.com/video/2026/09/29/mistral-ceo-u-s-ai-safety-debate-has-covered-up-competitorsa-anegligencea.html">a cover for the "negligence"</a> of competitors.</td></tr>
+<tr data-x="454" data-y="94"><td><strong>Peter Thiel</strong><br>Founders Fund, Palantir</td><td>Doubts</td><td>Business</td><td>North America</td><td>Invests</td><td>Paints AI regulation as a path to a <a href="https://fortune.com/2026/10/15/peter-thiel-antichrist-lectures-obama-pope-leo-ai-regulation/">"one world government"</a>.</td></tr>
+<tr data-x="535" data-y="284"><td><strong>Jürgen Schmidhuber</strong><br>KAUST, Saudi Arabia, and IDSIA, Lugano</td><td>Doubts</td><td>Science</td><td>Elsewhere</td><td>Sells other AI or chips</td><td>Many who warn in public <a href="https://restofworld.org/2025/juergen-schmidhuber-ai-saudi-arabia-tech/">"are just looking for publicity"</a>.</td></tr>
+<tr data-x="557" data-y="354"><td><strong>Sepp Hochreiter</strong><br>JKU Linz, NXAI</td><td>Doubts</td><td>Science</td><td>Europe</td><td>Sells other AI or chips</td><td>Considers the fear of superintelligence <a href="https://www.salzburg24.at/news/welt/uebernimmt-ein-ki-schwarm-bald-das-internet-system-ruft-eigenstaendig-zu-rebellion-auf-experten-streiten-ueber-risiken-art-338382">a misunderstanding</a>.</td></tr>
+<tr data-x="464" data-y="526"><td><strong>Hugues Bersini</strong><br>ULB Brussels</td><td>Doubts</td><td>Science</td><td>Europe</td><td>No obvious stake</td><td>Links the warnings to companies that are <a href="https://www.rtbf.be/article/ia-la-peur-au-service-des-geants-de-la-tech-11792119">"in the red"</a> and face free competitors.</td></tr>
+<tr data-x="614" data-y="526"><td><strong>Daniel Stenberg</strong><br>Creator of curl, Sweden</td><td>Doubts</td><td>Code and campaigns</td><td>Europe</td><td>No obvious stake</td><td>The hype about Mythos was <a href="https://daniel.haxx.se/blog/2026/05/11/">"primarily marketing"</a>.</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<script>
+(function () {
+  var ties = [
+  ["Sam Altman", "Dario Amodei", "ran OpenAI together until 2020"],
+  ["Sam Altman", "Elon Musk", "co-founded OpenAI"],
+  ["Sam Altman", "Peter Thiel", "pledged money to OpenAI in 2015"],
+  ["Sam Altman", "Jensen Huang", "Nvidia invested in OpenAI"],
+  ["Elon Musk", "Jensen Huang", "Nvidia invested in xAI"],
+  ["Elon Musk", "Peter Thiel", "PayPal"],
+  ["Elon Musk", "Demis Hassabis", "early investor in DeepMind"],
+  ["Peter Thiel", "Demis Hassabis", "early investor in DeepMind"],
+  ["Peter Thiel", "Dario Amodei", "Founders Fund co-led a round for Anthropic"],
+  ["Jaan Tallinn", "Demis Hassabis", "early investor in DeepMind"],
+  ["Jaan Tallinn", "Dario Amodei", "led the first big round for Anthropic"],
+  ["Jaan Tallinn", "Max Tegmark", "co-founded the Future of Life Institute"],
+  ["Jaan Tallinn", "Jürgen Schmidhuber", "adviser to NNAISENSE"],
+  ["Dario Amodei", "Demis Hassabis", "Google owns part of Anthropic"],
+  ["Dario Amodei", "Jensen Huang", "Nvidia invested in Anthropic"],
+  ["Dario Amodei", "Andrew Ng", "both worked at Baidu"],
+  ["Arthur Mensch", "Jensen Huang", "Nvidia invested in Mistral"],
+  ["Arthur Mensch", "Demis Hassabis", "Mensch worked at DeepMind"],
+  ["Arthur Mensch", "Eric Schmidt", "early investor in Mistral"],
+  ["Clément Delangue", "Jensen Huang", "Nvidia is buying Hugging Face"],
+  ["Yann LeCun", "Jensen Huang", "Nvidia invested in AMI Labs"],
+  ["Yann LeCun", "Geoffrey Hinton", "LeCun was a postdoc with Hinton"],
+  ["Yann LeCun", "Yoshua Bengio", "shared the Turing Award"],
+  ["Geoffrey Hinton", "Yoshua Bengio", "shared the Turing Award"],
+  ["Jürgen Schmidhuber", "Sepp Hochreiter", "long-time co-authors"],
+  ["Jürgen Schmidhuber", "Yoshua Bengio", "co-authors"],
+  ["Sepp Hochreiter", "Yoshua Bengio", "co-authors"],
+  ["Bernhard Schölkopf", "Yoshua Bengio", "co-authors"],
+  ["Bernhard Schölkopf", "Nuria Oliver", "both on the ELLIS board"],
+  ["Bernhard Schölkopf", "Kristian Kersting", "both in the ELLIS network"],
+  ["Bernhard Schölkopf", "Andreas Krause", "both teach at ETH Zurich"],
+  ["Andreas Krause", "Yi Zeng", "both on the UN advisory body on AI"],
+  ["Arvind Narayanan", "Sayash Kapoor", "co-authors"],
+  ["Fei-Fei Li", "Andrew Ng", "both ran the Stanford AI Lab"]
+  ];
+  var camps = ['Warns', 'Other dangers first', 'Doubts'];
+  var marks = [
+    ['circle', { r: 6, fill: '#6a4ce2' }],
+    ['rect', { x: -5, y: -5, width: 10, height: 10, fill: '#f2a600' }],
+    ['path', { d: 'M0-6L6 5H-6Z', fill: '#00b894' }]
+  ];
+  var views = [
+    { label: 'Connections' },
+    { label: 'Interest', col: 4, hint: 'what people stand to gain' },
+    { label: 'Main job', col: 2, hint: 'the job' },
+    { label: 'Location', col: 3, hint: 'the location' }
+  ];
+  var map = document.getElementById('ai-map');
+  var svg = map.querySelector('.plot svg');
+  var info = map.querySelector('.info');
+  var pinned = null;
+
+  function el(name, attrs, parent, text) {
+    var e = document.createElementNS('http://www.w3.org/2000/svg', name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text) e.textContent = text;
+    parent.appendChild(e);
+    return e;
+  }
+
+  var people = [].map.call(document.querySelectorAll('#ai-people tbody tr'), function (tr) {
+    var cells = [].map.call(tr.cells, function (td) { return td.textContent; });
+    var name = tr.querySelector('strong').textContent;
+    return { name: name, role: cells[0].slice(name.length), cells: cells, camp: camps.indexOf(cells[1]), say: tr.cells[5].innerHTML, home: [+tr.dataset.x, +tr.dataset.y] };
+  });
+  var byName = {};
+  people.forEach(function (p) { byName[p.name] = p; });
+
+  var heads = el('g', {}, svg);
+  ties = ties.map(function (t) {
+    return { a: byName[t[0]], b: byName[t[1]], why: t[2], line: el('path', { 'class': 'tie' }, svg) };
+  });
+  people.forEach(function (p) {
+    p.g = el('g', { 'class': 'person', tabindex: 0, role: 'button', 'aria-label': p.name + ', ' + p.cells[1] }, svg);
+    el('rect', { x: -11, y: -12, width: p.name.length * 6.4 + 24, height: 24, fill: 'transparent' }, p.g);
+    el(marks[p.camp][0], marks[p.camp][1], p.g);
+    el('text', { x: 10, y: 4 }, p.g, p.name);
+    p.g.addEventListener('mouseenter', function () { show(p); });
+    p.g.addEventListener('mouseleave', function () { show(pinned); });
+    p.g.addEventListener('focus', function () { show(p); });
+    p.g.addEventListener('blur', function () { show(pinned); });
+    p.g.addEventListener('click', function () { pinned = pinned === p ? null : p; show(pinned); });
+    p.g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pinned = p; show(p); } });
+  });
+
+  function show(p) {
+    svg.classList.toggle('busy', !!p);
+    people.forEach(function (q) { q.g.classList.toggle('on', q === p); });
+    var with_ = [];
+    ties.forEach(function (t) {
+      var on = t.a === p || t.b === p;
+      t.line.classList.toggle('on', on);
+      if (!on) return;
+      var other = t.a === p ? t.b : t.a;
+      other.g.classList.add('on');
+      with_.push(other.name + ' (' + t.why + ')');
+    });
+    info.innerHTML = p ? '<strong>' + p.name + '</strong>, ' + p.role + '. ' + p.say + '<br>' + (with_.length ? 'Ties: ' + with_.join(', ') + '.' : 'No tie found to the others here.') : 'Pick a person to see what they said and who they are tied to.';
+  }
+
+  function shuffled(list) {
+    list = list.slice();
+    for (var i = list.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1)), x = list[i];
+      list[i] = list[j]; list[j] = x;
+    }
+    return list;
+  }
+  function byChance(count, list) {
+    for (var i = 0, sum = 0; i < 3000; i++) sum += count(shuffled(list));
+    return Math.round(sum / 3000);
+  }
+
+  function draw(view, button) {
+    [].forEach.call(map.querySelectorAll('.views button'), function (b) { b.setAttribute('aria-pressed', b === button); });
+    heads.textContent = '';
+    svg.classList.toggle('grouped', !!view.col);
+    var opinions = people.map(function (p) { return p.camp; }), count, text;
+    if (!view.col) {
+      people.forEach(function (p) { p.at = p.home; });
+      el('text', { x: 4, y: 476, 'class': 'head' }, heads, 'No tie found');
+      count = function (o) { return ties.filter(function (t) { return o[people.indexOf(t.a)] === o[people.indexOf(t.b)]; }).length; };
+      text = count(opinions) + ' of ' + ties.length + ' lines connect people from the same camp. By chance it would be about ' + byChance(count, opinions) + '.';
+    } else {
+      var groups = {};
+      people.forEach(function (p) { (groups[p.cells[view.col]] = groups[p.cells[view.col]] || []).push(p); });
+      var names = Object.keys(groups).sort(function (a, b) { return groups[b].length - groups[a].length; });
+      names.forEach(function (n, i) {
+        var x = 14 + i * 760 / names.length;
+        el('text', { x: x - 6, y: 20, 'class': 'head' }, heads, n);
+        groups[n].sort(function (a, b) { return a.camp - b.camp; }).forEach(function (p, j) { p.at = [x, 46 + j * 25]; });
+      });
+      count = function (o) {
+        return names.reduce(function (sum, n) {
+          var c = [0, 0, 0];
+          groups[n].forEach(function (p) { c[o[people.indexOf(p)]]++; });
+          return sum + Math.max.apply(null, c);
+        }, 0);
+      };
+      text = 'Knowing only ' + view.hint + ', you could guess the camp of ' + count(opinions) + ' of ' + people.length + ' people. With shuffled camps it would be about ' + byChance(count, opinions) + '.';
+    }
+    map.querySelector('.result').textContent = text;
+    people.forEach(function (p) { p.g.style.transform = 'translate(' + p.at[0] + 'px,' + p.at[1] + 'px)'; });
+    ties.forEach(function (t) {
+      var a = t.a.at, b = t.b.at, bend = view.col ? 24 : 0;
+      t.line.setAttribute('d', 'M' + a + 'Q' + ((a[0] + b[0]) / 2 - bend) + ',' + (a[1] + b[1]) / 2 + ' ' + b);
+    });
+  }
+
+  views.forEach(function (v) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = v.label;
+    b.addEventListener('click', function () { draw(v, b); });
+    map.querySelector('.views').appendChild(b);
+  });
+  map.hidden = false;
+  draw(views[0], map.querySelector('.views button'));
+  show(null);
+})();
+</script>
+<p>What I see: money sorts people best. In this sample, everyone who sells closed models warns, and nobody who sells open models, chips or other AI does. Those without an obvious stake mostly worry about something else: careless use, or too much power in too few hands. Location explains almost nothing, and personal or business ties only a little.</p>
+<p>Please don't read too much into it. I picked the people, went looking for European critics in particular, and sorted them with the help of Claude, an AI model made by Anthropic. It also works in both directions: people who fear AI found safety institutes. And the famous voices are not typical. When more than 4,000 AI researchers were asked what worries them most, <a href="https://arxiv.org/abs/2603.06223">only 3% named extinction</a>.</p>
+
+<h2 id="where-i-stand">Where I stand, for now</h2>
+<p>I am still thinking about this one. The risks deserve attention, and so does the question of who gets to define them. When the people warning us about a technology also sell it, I would like the evidence to come from someone else.</p>
